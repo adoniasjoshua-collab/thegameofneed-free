@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação Avançada - Resultados</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/results.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="results-page-container">
+        <div id="pdf-export-area">
+            <header class="results-header">
+                <h1 id="main-title">Resultado da Avaliação</h1>
+                <p id="user-greeting" class="subtitle">Parabéns, ...</p>
+            </header>
+
+            <main>
+                <section class="user-identity-card card">
+                    <div class="identity-item"><strong>Nome:</strong> <span id="user-name">...</span></div>
+                    <div class="identity-item"><strong>Cidade:</strong> <span id="user-city">...</span></div>
+                    <div class="identity-item"><strong>Área Avaliada:</strong> <span id="area-evaluated">...</span></div>
+                    <div class="identity-item"><strong>Data:</strong> <span id="evaluation-date">...</span></div>
+                </section>
+
+                <section class="card chart-container">
+                    <h2>Seu Mapa Emocional</h2>
+                    <p>Este gráfico revela como você está suprindo suas 6 necessidades humanas nesta área da vida.</p>
+                    <div class="chart-wrapper">
+                        <canvas id="needsRadar"></canvas>
+                    </div>
+                </section>
+
+                <section id="needs-cards-container" class="results-grid">
+                    <div class="need-card" id="certainty-card">
+                        <div class="card-header">
+                            <h3>Segurança / Certeza</h3>
+                            <div class="score-badge" id="certainty-badge">
+                                Pontuação: <span class="score" id="certainty-score">0.0</span>
+                            </div>
+                        </div>
+                        <div class="card-content" id="certainty-feedback">Carregando feedback...</div>
+                    </div>
+                    <div class="need-card" id="variety-card">
+                        <div class="card-header">
+                            <h3>Estímulo / Variedade</h3>
+                            <div class="score-badge" id="variety-badge">
+                                Pontuação: <span class="score" id="variety-score">0.0</span>
+                            </div>
+                        </div>
+                        <div class="card-content" id="variety-feedback">Carregando feedback...</div>
+                    </div>
+                    <div class="need-card" id="significance-card">
+                        <div class="card-header">
+                            <h3>Importância / Significado</h3>
+                            <div class="score-badge" id="significance-badge">
+                                Pontuação: <span class="score" id="significance-score">0.0</span>
+                            </div>
+                        </div>
+                        <div class="card-content" id="significance-feedback">Carregando feedback...</div>
+                    </div>
+                    <div class="need-card" id="connection-card">
+                        <div class="card-header">
+                            <h3>Amor & Conexão</h3>
+                            <div class="score-badge" id="connection-badge">
+                                Pontuação: <span class="score" id="connection-score">0.0</span>
+                            </div>
+                        </div>
+                        <div class="card-content" id="connection-feedback">Carregando feedback...</div>
+                    </div>
+                    <div class="need-card" id="growth-card">
+                        <div class="card-header">
+                            <h3>Crescimento</h3>
+                            <div class="score-badge" id="growth-badge">
+                                Pontuação: <span class="score" id="growth-score">0.0</span>
+                            </div>
+                        </div>
+                        <div class="card-content" id="growth-feedback">Carregando feedback...</div>
+                    </div>
+                    <div class="need-card" id="contribution-card">
+                        <div class="card-header">
+                            <h3>Contribuição</h3>
+                            <div class="score-badge" id="contribution-badge">
+                                Pontuação: <span class="score" id="contribution-score">0.0</span>
+                            </div>
+                        </div>
+                        <div class="card-content" id="contribution-feedback">Carregando feedback...</div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <div class="actions-container">
+            <button id="download-pdf-btn" class="btn-action">Baixar Relatório em PDF</button>
+            <button id="download-docx-btn" class="btn-action secondary">Baixar versão DOCX</button>
+            <button id="generate-report-premium" class="btn-premium" onclick="generatePremiumReport()">Gerar Relatório Premium Detalhado</button>
+        </div>
+
+        <footer>
+            <p>The Game of Needs - Uma ferramenta para clareza e ação.</p>
+        </footer>
+    </div>
+
+    <script src="../assets/js/needs-results.js"></script>
+    <script src="../assets/js/needs-pdf.js"></script>
+    <script src="../assets/js/needs-docx.js"></script>
+    <script src="../assets/js/report-premium.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação Avançada – As 6 Necessidades Humanas</title>
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/components.css" />
+</head>
+<body>
+    <header>
+        <h1>Avaliação Avançada – As 6 Necessidades Humanas</h1>
+        <p>Em breve, um novo módulo para explorar suas necessidades em profundidade.</p>
+    </header>
+    <main style="padding: 20px;">
+        <p style="text-align: center; margin-bottom: 40px;">Conteúdo da avaliação avançada será adicionado aqui.</p>
+
+        <section style="max-width: 600px; margin: 40px auto; text-align: center; background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+            <h2 style="font-size: 1.5rem; color: #333; margin-bottom: 10px;">Escolha a área da vida que deseja avaliar</h2>
+            <p style="font-size: 1rem; color: #666; margin-bottom: 25px;">Selecione uma opção para analisar como as 6 Necessidades Humanas se manifestam nela.</p>
+            
+            <select id="areaSelector" onchange="enableButton()" style="width: 100%; padding: 12px; font-size: 1rem; border-radius: 8px; border: 1px solid #ccc; margin-bottom: 25px;">
+                <option value="" disabled selected>Selecione uma área...</option>
+                <option value="purpose">Propósito & Identidade Pessoal</option>
+                <option value="relationships">Relacionamentos & Família</option>
+                <option value="work">Trabalho, Liderança & Finanças</option>
+                <option value="spirituality">Espiritualidade & Vida com Deus</option>
+                <option value="health">Saúde & Energia</option>
+                <option value="emotions">Equilíbrio Emocional</option>
+            </select>
+
+            <button id="continueBtn" class="cta-button" disabled style="width: 100%; padding: 15px; font-size: 1.1rem; cursor: pointer;">Continuar</button>
+        </section>
+
+        <div id="needs-questions"></div>
+
+        <script>
+            function enableButton() {
+                const selector = document.getElementById('areaSelector');
+                const button = document.getElementById('continueBtn'); 
+                if (selector.value) {
+                    button.disabled = false;
+                }
+            }
+
+            document.getElementById('continueBtn')?.addEventListener('click', () => {
+                const selectedArea = document.getElementById('areaSelector').value;
+                if (selectedArea) {
+                    // Redireciona para a nova página de quiz, passando a área como parâmetro
+                    window.location.href = `./pages/needs-quiz.html?area=${selectedArea}`;
+                }
+            });
+        </script>
+    </main>
+</body>
+</html>

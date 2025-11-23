@@ -1,0 +1,89 @@
+.quiz-container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+}
+
+#quiz-area-label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #6f3cc3;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #e9ecef;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    height: 15px;
+    overflow: hidden;
+}
+
+#quiz-progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #6f3cc3;
+    border-radius: 25px;
+    transition: width 0.4s ease-in-out;
+}
+
+#question-text {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+#options-container {
+    display: grid;
+    gap: 15px;
+}
+
+.option-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+    text-align: left;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.option-btn.selected {
+    border-color: #6f3cc3;
+    background-color: #f2eefe;
+    font-weight: bold;
+}
+
+.quiz-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+#progress {
+    font-weight: 500;
+    color: #555;
+}
+
+#next-btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #6f3cc3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#next-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}

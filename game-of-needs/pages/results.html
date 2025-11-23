@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado da Avaliacao - Game of Needs</title>
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .results-wrapper {
+            width: min(1100px, 100%);
+            margin: 0 auto;
+            padding: clamp(12px, 3vw, 32px);
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .results-hero {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .results-hero h1 {
+            margin-bottom: 0.25rem;
+            font-size: clamp(2rem, 3vw, 2.8rem);
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.9rem;
+            color: #8c97ab;
+            margin-bottom: 0;
+        }
+
+        .hero-subtitle {
+            color: #4d5c6f;
+            margin: 0 auto;
+            max-width: 640px;
+            font-size: 1rem;
+        }
+
+        .user-recognition {
+            font-weight: 600;
+            margin: 0.25rem 0 0;
+            color: #2f3b4c;
+        }
+
+        main.results-content {
+            width: 100%;
+        }
+
+        #pdf-export-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .radar-card,
+        .results-section {
+            background: #fff;
+            border-radius: 20px;
+            padding: clamp(24px, 3vw, 40px);
+            box-shadow: 0 18px 60px rgba(15, 23, 42, 0.08);
+            width: 100%;
+        }
+
+        .radar-card__header,
+        .results-section__header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .radar-card__header h2,
+        .results-section__header h2 {
+            margin: 0;
+            font-size: 1.35rem;
+            color: #1a2533;
+        }
+
+        .radar-card__header p,
+        .results-section__header p {
+            margin: 0;
+            color: #627086;
+            max-width: 520px;
+        }
+
+        .score-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+            background: rgba(108, 92, 231, 0.12);
+            color: #6c5ce7;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .score-pill span.dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #6c5ce7;
+            display: inline-block;
+        }
+
+        .chart-wrapper {
+            width: min(620px, 100%);
+            height: min(420px, 60vh);
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .chart-wrapper canvas {
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        #results-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .result-block {
+            padding: 1.5rem;
+            border-radius: 16px;
+            border: 2px solid #eef2f7;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+            text-align: left;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .result-block:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+        }
+
+        .result-block h2 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            color: #1f2a37;
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .result-block p {
+            margin: 0.4rem 0 1rem;
+            color: #344055;
+            line-height: 1.5;
+        }
+
+        .result-block ul {
+            list-style: none;
+            margin: 0;
+            padding-left: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .result-block ul li {
+            position: relative;
+            padding-left: 1.2rem;
+            font-size: 0.95rem;
+            color: #2b394d;
+        }
+
+        .result-block ul li::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: currentColor;
+            position: absolute;
+            top: 0.55rem;
+            left: 0.2rem;
+        }
+
+        .button-row {
+            display: flex;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="results-wrapper">
+        <header class="results-hero">
+            <p class="eyebrow">Relatorio Personalizado</p>
+            <h1>Resultado da Avaliacao</h1>
+            <p id="userRecognition" class="user-recognition"></p>
+            <p class="hero-subtitle">
+                Visualize o equilibrio entre as areas avaliadas e receba orientacoes praticas para evoluir com constancia.
+            </p>
+        </header>
+        <main class="results-content">
+            <section id="pdf-export-container">
+                <section class="radar-card">
+                    <div class="radar-card__header">
+                        <div>
+                            <h2>Mapa geral das areas</h2>
+                            <p>O grafico compara a media obtida em cada area respondida.</p>
+                        </div>
+                        <div class="score-pill">
+                            <span class="dot"></span>
+                            Pontuacao media
+                        </div>
+                    </div>
+                    <div class="chart-wrapper">
+                        <canvas id="radarChart"></canvas>
+                    </div>
+                </section>
+                <section class="results-section">
+                    <div class="results-section__header">
+                        <div>
+                            <h2>Insights e proximos passos</h2>
+                            <p>Nivel de cada area avaliada, comentarios importantes e sugestoes claras de acao.</p>
+                        </div>
+                    </div>
+                    <div id="results-container">
+                        <!-- Resultados carregados via JS -->
+                    </div>
+                </section>
+            </section>
+            <div class="button-row">
+                <button id="download-general-pdf-btn" class="cta-button">Baixar PDF</button>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="../assets/js/results.js"></script>
+</body>
+</html>

@@ -1,0 +1,2592 @@
+{
+  "vida_espiritual_proposito": {
+    "area_nome": "Vida Espiritual & Propósito Pessoal",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Quando você enfrenta momentos difíceis, qual é sua principal fonte de segurança espiritual?",
+        "opcoes": {
+          "construtiva": "Buscar a Deus em oração, leitura bíblica e direção espiritual.",
+          "neutra": "Conversar com amigos ou tentar manter a calma.",
+          "destrutiva": "Fugir do problema, reclamar, ou se afastar de tudo."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Como você lida com a incerteza sobre o seu propósito de vida?",
+        "opcoes": {
+          "construtiva": "Pratico reflexão, jejuns, mentorias espirituais e reviso meus valores.",
+          "neutra": "Penso sobre isso às vezes, mas deixo o assunto para depois.",
+          "destrutiva": "Ignoro totalmente e vivo no modo automático."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Com que frequência você sente paz interior?",
+        "opcoes": {
+          "construtiva": "Diariamente, porque nutro minha espiritualidade.",
+          "neutra": "Às vezes, depende da semana.",
+          "destrutiva": "Quase nunca; vivo tenso ou desconectado."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Como você alimenta sua espiritualidade de formas novas?",
+        "opcoes": {
+          "construtiva": "Estudos, jejuns, grupos, mentorias, louvor, missões.",
+          "neutra": "Varío quando dá.",
+          "destrutiva": "Me desconecto e busco distrações digitais."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Quando está entediado, você busca estímulo espiritual ou apenas distração?",
+        "opcoes": {
+          "construtiva": "Busco leitura, oração, reflexão e crescimento.",
+          "neutra": "Às vezes espiritual, às vezes distração.",
+          "destrutiva": "Redes sociais, séries, comida, pornografia, jogos."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "O quanto sua espiritualidade traz alegria e entusiasmo ao seu dia?",
+        "opcoes": {
+          "construtiva": "Muito — é combustível emocional.",
+          "neutra": "Às vezes.",
+          "destrutiva": "Quase nunca."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "O quanto sua identidade está alinhada com seu propósito espiritual?",
+        "opcoes": {
+          "construtiva": "Estou vivendo o que creio ser minha missão.",
+          "neutra": "Parcialmente alinhado.",
+          "destrutiva": "Vivendo algo que não tem nada a ver comigo."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "O quanto você sente que sua vida tem valor aos olhos de Deus e das pessoas?",
+        "opcoes": {
+          "construtiva": "Muito — entendo meu papel no Reino e na vida.",
+          "neutra": "Às vezes.",
+          "destrutiva": "Me sinto perdido ou irrelevante."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Como você reage quando sente falta de reconhecimento?",
+        "opcoes": {
+          "construtiva": "Reforço minha identidade em Deus e sigo firme.",
+          "neutra": "Fico pensativo, mas deixo passar.",
+          "destrutiva": "Fico carente, ferido ou busco validação externa."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Qual é seu nível de conexão com Deus no dia a dia?",
+        "opcoes": {
+          "construtiva": "Converso com Ele durante o dia; sinto proximidade real.",
+          "neutra": "Falo com Ele às vezes.",
+          "destrutiva": "Quase não oro; vivo desconectado."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Como está sua convivência com pessoas que fortalecem sua fé?",
+        "opcoes": {
+          "construtiva": "Muito ativa — célula, igreja, amigos espirituais.",
+          "neutra": "Mediana; estou presente às vezes.",
+          "destrutiva": "Quase inexistente."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Quando está emocionalmente fraco, você busca apoio espiritual?",
+        "opcoes": {
+          "construtiva": "Sim, imediatamente.",
+          "neutra": "Às vezes.",
+          "destrutiva": "Não, me isolo completamente."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "O quanto você investe em seu crescimento espiritual semanalmente?",
+        "opcoes": {
+          "construtiva": "Práticas intencionais: devocional, cursos, mentores, estudo.",
+          "neutra": "Alguma coisa quando sobra tempo.",
+          "destrutiva": "Nada, apenas sobrevivo."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Como você reage quando percebe estagnação espiritual?",
+        "opcoes": {
+          "construtiva": "Busco direção, ajuda e retomo hábitos fortes.",
+          "neutra": "Tento melhorar aos poucos.",
+          "destrutiva": "Finjo que está tudo bem."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você sente que está se tornando uma pessoa espiritualmente melhor?",
+        "opcoes": {
+          "construtiva": "Claramente sim.",
+          "neutra": "Talvez.",
+          "destrutiva": "Não vejo evolução nenhuma."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Como você contribui para o crescimento espiritual de outras pessoas?",
+        "opcoes": {
+          "construtiva": "Discipulado, oração, apoio, servir.",
+          "neutra": "Ajudando quando pedem.",
+          "destrutiva": "Não contribuo."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você sente que sua vida abençoa outras pessoas?",
+        "opcoes": {
+          "construtiva": "Sim — diariamente.",
+          "neutra": "Às vezes.",
+          "destrutiva": "Raramente."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Com que frequência você se envolve em algo maior que você mesmo?",
+        "opcoes": {
+          "construtiva": "Projetos espirituais, missões, serviço ao próximo.",
+          "neutra": "Eventualmente participo.",
+          "destrutiva": "Nunca me envolvo."
+        }
+      }
+    ]
+  },
+  "casamento_relacionamento": {
+    "area_nome": "Casamento / Relacionamento Amoroso",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Como você reage emocionalmente quando sente que o relacionamento está instável?",
+        "opcoes": {
+          "construtiva": "Busco diálogo, oração, clareza e alinhamento emocional.",
+          "neutra": "Espero o clima melhorar sozinho.",
+          "destrutiva": "Entro em ansiedade, brigas ou me fecho totalmente."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Quando há conflito no relacionamento, qual é sua postura mais comum?",
+        "opcoes": {
+          "construtiva": "Conversar com calma, ouvir e buscar solução.",
+          "neutra": "Fico na defensiva, mas tento evitar piora.",
+          "destrutiva": "Ataque verbal, silêncio agressivo ou fuga emocional."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Como você lida com inseguranças afetivas?",
+        "opcoes": {
+          "construtiva": "Abro o coração e trato isso com maturidade.",
+          "neutra": "Guardo para mim e sigo.",
+          "destrutiva": "Ciúmes, controle, comparação, espionagem ou paranoia."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Como você mantém o relacionamento vivo e interessante?",
+        "opcoes": {
+          "construtiva": "Criamos momentos novos, conversas profundas e intimidade intencional.",
+          "neutra": "Às vezes fazemos algo diferente.",
+          "destrutiva": "Cada um no celular, rotina fria e zero novidade."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Quando o relacionamento entra na rotina, o que você faz?",
+        "opcoes": {
+          "construtiva": "Proponho novidades, encontros e conexão criativa.",
+          "neutra": "Aceito a rotina e deixo as coisas fluírem.",
+          "destrutiva": "Busco dopamina fora: redes sociais, flertes, pornografia ou isolamento."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "O quanto você investe em diversão afetiva a dois?",
+        "opcoes": {
+          "construtiva": "Rir, brincar, viajar, sair, criar memórias.",
+          "neutra": "Às vezes fazemos algo.",
+          "destrutiva": "Quase nada — convivência pesada ou monótona."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "O quanto você se sente valorizado(a) dentro do relacionamento?",
+        "opcoes": {
+          "construtiva": "Sinto-me reconhecido e importante.",
+          "neutra": "Mais ou menos.",
+          "destrutiva": "Me sinto ignorado, desvalorizado ou tratado com indiferença."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Como você demonstra importância ao seu parceiro(a)?",
+        "opcoes": {
+          "construtiva": "Afeto, palavras, tempo de qualidade e presença.",
+          "neutra": "Faço o básico.",
+          "destrutiva": "Ignoro, desprezo ou trato com frieza."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "O quanto o relacionamento aumenta sua autoestima?",
+        "opcoes": {
+          "construtiva": "Muito — sinto que cresço ao lado da pessoa.",
+          "neutra": "Um pouco.",
+          "destrutiva": "Me diminui, me desgasta ou me faz duvidar de mim."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Como está o nível de conexão emocional entre vocês?",
+        "opcoes": {
+          "construtiva": "Profundo — conversas sinceras, transparência e carinho.",
+          "neutra": "Oscila.",
+          "destrutiva": "Distância, frieza, silêncio ou ressentimentos."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Como está o tempo de qualidade a dois?",
+        "opcoes": {
+          "construtiva": "Intencional e frequente.",
+          "neutra": "Às vezes conseguimos.",
+          "destrutiva": "Quase inexistente."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Como você reage quando seu parceiro(a) demonstra fragilidade emocional?",
+        "opcoes": {
+          "construtiva": "Apoio, acolho, escuto e ofereço segurança.",
+          "neutra": "Fico sem saber o que fazer.",
+          "destrutiva": "Critico, ignoro ou me irrito."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês crescem juntos como casal?",
+        "opcoes": {
+          "construtiva": "Sim, evoluímos em fé, maturidade e caráter.",
+          "neutra": "Mais ou menos.",
+          "destrutiva": "Estamos estagnados ou regredindo."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Quando surgem problemas antigos, como vocês lidam?",
+        "opcoes": {
+          "construtiva": "Tratamos a raiz e buscamos cura.",
+          "neutra": "Ignoramos até passar.",
+          "destrutiva": "Repetimos padrões tóxicos."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Como está o desenvolvimento emocional individual dentro da relação?",
+        "opcoes": {
+          "construtiva": "Ambos evoluindo.",
+          "neutra": "Pouca evolução.",
+          "destrutiva": "Um bloqueia o outro."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "O quanto você contribui para o bem-estar emocional do seu parceiro(a)?",
+        "opcoes": {
+          "construtiva": "Cuidado ativo: apoio, acolhimento, parceria.",
+          "neutra": "Às vezes ajudo.",
+          "destrutiva": "Sou indiferente ou crítico."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Vocês contribuem juntos para algo maior que a relação?",
+        "opcoes": {
+          "construtiva": "Sim — projetos, fé, propósitos, serviço.",
+          "neutra": "Muito pouco.",
+          "destrutiva": "Nada — cada um vive sua própria vida."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Quando seu parceiro(a) precisa de apoio, qual é sua reação?",
+        "opcoes": {
+          "construtiva": "Estou presente com disposição e amor.",
+          "neutra": "Ajudo quando dá.",
+          "destrutiva": "Ignoro, critico ou reclamo."
+        }
+      }
+    ]
+  },
+  "vida_espiritual_do_casal": {
+    "area_nome": "Vida Espiritual do Casal",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Com que frequência vocês oram ou têm um momento espiritual juntos para fortalecer a base do relacionamento?",
+        "opcoes": {
+          "construtiva": "Com frequência, é um pilar central da nossa união.",
+          "neutra": "Apenas em cultos ou eventos, sem uma prática diária a sós.",
+          "destrutiva": "Raramente ou nunca; cada um segue sua fé de forma separada."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Quando enfrentam uma crise, a fé compartilhada serve como um porto seguro para vocês?",
+        "opcoes": {
+          "construtiva": "Sim, buscar a Deus juntos é nossa primeira reação e nos dá paz.",
+          "neutra": "Tentamos nos apoiar, mas a espiritualidade não é o foco principal.",
+          "destrutiva": "A crise geralmente nos afasta ainda mais, inclusive na fé."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Vocês sentem que o relacionamento está espiritualmente protegido e alinhado com valores em comum?",
+        "opcoes": {
+          "construtiva": "Sim, temos clareza dos nossos valores e isso nos dá segurança.",
+          "neutra": "Temos valores parecidos, mas não conversamos sobre isso.",
+          "destrutiva": "Nossos valores espirituais são diferentes e isso gera insegurança."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Como vocês inovam na vida espiritual para não cair na rotina?",
+        "opcoes": {
+          "construtiva": "Buscamos estudos, devocionais temáticos, retiros ou servimos em projetos novos.",
+          "neutra": "Às vezes fazemos algo diferente, mas geralmente seguimos o mesmo ritual.",
+          "destrutiva": "Qualquer tentativa de algo novo gera desconforto ou discussão."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "A vida espiritual de vocês traz momentos de alegria, entusiasmo e novas descobertas?",
+        "opcoes": {
+          "construtiva": "Sim, é uma fonte de renovação e alegria para o casal.",
+          "neutra": "É mais um compromisso sério do que uma fonte de alegria.",
+          "destrutiva": "É um assunto pesado, monótono ou totalmente ausente."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Vocês se permitem explorar diferentes formas de expressão espiritual juntos (louvor, natureza, arte, etc.)?",
+        "opcoes": {
+          "construtiva": "Sim, estamos sempre abertos a novas formas de conectar com Deus.",
+          "neutra": "Somos muito presos a uma única forma de praticar nossa fé.",
+          "destrutiva": "Não temos interesse em explorar nada espiritualmente."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que sua jornada espiritual é valorizada e respeitada pelo seu parceiro(a)?",
+        "opcoes": {
+          "construtiva": "Totalmente, sinto que minha fé é honrada e incentivada.",
+          "neutra": "Há respeito, mas não há um incentivo ou participação ativa.",
+          "destrutiva": "Sinto que minha fé é minimizada, criticada ou ignorada."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Vocês sentem que, como casal, possuem um propósito espiritual único e importante?",
+        "opcoes": {
+          "construtiva": "Sim, sentimos que Deus nos uniu com uma missão específica.",
+          "neutra": "Acreditamos em Deus, mas nunca pensamos em um propósito como casal.",
+          "destrutiva": "A espiritualidade é usada para cobrar ou manipular um ao outro."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "A responsabilidade pela vida espiritual do casal é compartilhada ou recai sobre apenas um de vocês?",
+        "opcoes": {
+          "construtiva": "É totalmente compartilhada, ambos somos protagonistas.",
+          "neutra": "Apenas um de nós é o 'líder' espiritual da relação.",
+          "destrutiva": "Nenhum dos dois assume a responsabilidade, deixando a área à deriva."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "A prática da fé tem aproximado vocês, criando mais intimidade e parceria?",
+        "opcoes": {
+          "construtiva": "Sim, orar e buscar a Deus juntos é o que mais nos conecta.",
+          "neutra": "Temos momentos bons, mas a conexão espiritual oscila muito.",
+          "destrutiva": "Falar sobre fé geralmente termina em debate ou distanciamento."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Vocês conseguem ser vulneráveis um com o outro em assuntos de fé, medos e dúvidas?",
+        "opcoes": {
+          "construtiva": "Sim, criamos um ambiente seguro para abrir o coração sem julgamentos.",
+          "neutra": "Evitamos tocar em assuntos espirituais muito profundos ou polêmicos.",
+          "destrutiva": "Um dos parceiros demonstra resistência ou desinteresse em conversar."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Vocês caminham juntos como 'um só', buscando direção divina para as decisões do casal?",
+        "opcoes": {
+          "construtiva": "Sim, as decisões mais importantes são tomadas após oração e alinhamento.",
+          "neutra": "Tomamos decisões juntos, mas raramente nos alinhamos espiritualmente.",
+          "destrutiva": "Cada um toma suas próprias decisões e a espiritualidade não faz parte."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês estão crescendo e evoluindo espiritualmente juntos, ou um está ficando para trás?",
+        "opcoes": {
+          "construtiva": "Estamos ambos em uma jornada de crescimento, apoiando um ao outro.",
+          "neutra": "Um de nós está crescendo muito mais que o outro, e isso às vezes nos distancia.",
+          "destrutiva": "Sentimos que estamos estagnados ou até regredindo espiritualmente como casal."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês investem tempo em aprender mais sobre a fé juntos (leitura, cursos, pregações)?",
+        "opcoes": {
+          "construtiva": "Sim, temos metas de estudo e aprendizado em casal.",
+          "neutra": "Crescemos individualmente, mas não temos o hábito de estudar juntos.",
+          "destrutiva": "Não buscamos ativamente o crescimento espiritual."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Como casal, vocês aprendem com os erros e buscam se tornar pessoas melhores segundo a fé que compartilham?",
+        "opcoes": {
+          "construtiva": "Sim, os desafios nos amadurecem e nos aproximam de Deus.",
+          "neutra": "Temos dificuldade em aprender com os erros e costumamos repeti-los.",
+          "destrutiva": "Não conversamos sobre nossos erros ou evolução espiritual."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Como casal, vocês usam sua fé e seus dons para servir e abençoar outras pessoas?",
+        "opcoes": {
+          "construtiva": "Sim, estamos engajados em ministérios, projetos sociais ou em servir pessoas.",
+          "neutra": "Apenas um de nós se envolve em serviço, o outro não participa.",
+          "destrutiva": "Não contribuímos de nenhuma forma, focamos apenas em nós mesmos."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Vocês sentem alegria e propósito ao contribuir espiritualmente como uma unidade?",
+        "opcoes": {
+          "construtiva": "Sim, servir juntos fortalece nosso propósito e nossa união.",
+          "neutra": "Ajudamos quando sobra tempo ou quando somos convidados.",
+          "destrutiva": "A ideia de servir juntos parece um peso ou obrigação."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "O relacionamento de vocês inspira outros casais a crescerem espiritualmente?",
+        "opcoes": {
+          "construtiva": "Sim, frequentemente somos vistos como referência e procurados para conselhos.",
+          "neutra": "Não sabemos, nunca pensamos nisso.",
+          "destrutiva": "Nosso relacionamento não é um bom exemplo espiritual para ninguém."
+        }
+      }
+    ]
+  },
+  "sexualidade": {
+    "area_nome": "Conexão, Intimidade & Sexualidade (Casais)",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Quão seguro você se sente para ser vulnerável e expressar suas necessidades íntimas ao seu parceiro(a)?",
+        "opcoes": {
+          "construtiva": "Totalmente seguro; temos um ambiente de confiança e respeito mútuo.",
+          "neutra": "Sinto-me seguro às vezes, mas evito tocar em assuntos mais delicados.",
+          "destrutiva": "Não me sinto seguro; vulnerabilidade é recebida com crítica ou indiferença."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Quando há um desentendimento, como a intimidade de vocês é afetada?",
+        "opcoes": {
+          "construtiva": "Pausamos a intimidade para resolver o conflito emocional primeiro.",
+          "neutra": "Ficamos distantes por um tempo até a poeira baixar sozinha.",
+          "destrutiva": "A intimidade é usada como punição, barganha ou simplesmente desaparece."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "A vida íntima de vocês é uma fonte de paz e segurança ou de ansiedade e pressão?",
+        "opcoes": {
+          "construtiva": "É uma fonte de segurança, paz e conexão.",
+          "neutra": "Oscila entre momentos bons e períodos de pressão.",
+          "destrutiva": "Geralmente é uma fonte de ansiedade, obrigação ou frustração."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Com que frequência vocês buscam inovar na vida a dois para fugir da rotina (novos carinhos, lugares, conversas)?",
+        "opcoes": {
+          "construtiva": "Com frequência; exploramos novas formas de nos conectar com criatividade.",
+          "neutra": "De vez em quando, mas a rotina geralmente domina.",
+          "destrutiva": "Nunca. A intimidade se tornou previsível, automática ou inexistente."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Quando a rotina sexual se instala, qual é a reação de vocês?",
+        "opcoes": {
+          "construtiva": "Conversamos abertamente sobre desejos e buscamos novidades juntos.",
+          "neutra": "Percebemos a rotina, mas não fazemos muito para mudar.",
+          "destrutiva": "Um de nós (ou ambos) busca estímulo fora da relação (pornografia, flertes)."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "A vida íntima de vocês inclui surpresa, romance e diversão?",
+        "opcoes": {
+          "construtiva": "Sim, o romance e a brincadeira são partes constantes da nossa conexão.",
+          "neutra": "Acontece, mas é raro. Geralmente somos muito diretos.",
+          "destrutiva": "Não há espaço para romance ou diversão; é algo mecânico."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você se sente genuinamente desejado(a) e valorizado(a) pelo seu parceiro(a)?",
+        "opcoes": {
+          "construtiva": "Sim, sinto que sou importante e desejado(a) de forma consistente.",
+          "neutra": "Sinto-me querido(a), mas às vezes questiono se sou realmente desejado(a).",
+          "destrutiva": "Sinto-me invisível, rejeitado(a) ou como uma obrigação a ser cumprida."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Como vocês expressam que o outro é importante na intimidade?",
+        "opcoes": {
+          "construtiva": "Com elogios, tempo de qualidade, presença e foco no prazer do outro.",
+          "neutra": "Com gestos físicos, mas com poucas palavras de afirmação.",
+          "destrutiva": "Há um desequilíbrio claro, onde um se sente usado e o outro pressionado."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "A intimidade fortalece sua autoestima ou a diminui?",
+        "opcoes": {
+          "construtiva": "Fortalece muito, me sinto mais confiante e amado(a).",
+          "neutra": "Não afeta muito minha autoestima, nem para o bem, nem para o mal.",
+          "destrutiva": "Diminui minha autoestima, me sinto inadequado(a) ou criticado(a)."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "A intimidade física de vocês é uma consequência da conexão emocional do dia a dia?",
+        "opcoes": {
+          "construtiva": "Sim, ela flui naturalmente de uma forte conexão emocional e amizade.",
+          "neutra": "Às vezes sim, outras vezes acontece de forma desconectada.",
+          "destrutiva": "Não, a intimidade é puramente física, sem conexão emocional profunda."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Vocês dedicam tempo para 'namorar' (conversar, sair, flertar) sem as pressões do dia a dia?",
+        "opcoes": {
+          "construtiva": "Sim, temos nossos rituais de conexão que alimentam o romance.",
+          "neutra": "Gostaríamos de fazer mais, mas a rotina nos engole.",
+          "destrutiva": "Não há mais clima ou tempo para isso, vivemos como colegas de casa."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Após a intimidade, vocês se sentem mais próximos e carinhosos, ou mais distantes?",
+        "opcoes": {
+          "construtiva": "Definitivamente mais próximos, com mais carinho e conversas.",
+          "neutra": "Não muda muito o que sentíamos antes.",
+          "destrutiva": "Geralmente nos sentimos mais distantes ou até vazios."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês conversam sobre como podem melhorar a vida íntima e a conexão de vocês?",
+        "opcoes": {
+          "construtiva": "Sim, é um diálogo aberto e constante para evoluirmos juntos.",
+          "neutra": "Tocamos no assunto raramente, geralmente após um problema.",
+          "destrutiva": "Estamos estagnados e não há diálogo sobre como melhorar."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês buscam aprender sobre as necessidades e desejos um do outro?",
+        "opcoes": {
+          "construtiva": "Sim, através de conversas, livros ou cursos para casais.",
+          "neutra": "Acreditamos que já nos conhecemos o suficiente.",
+          "destrutiva": "Um de nós está crescendo, enquanto o outro permanece imaturo ou desinteressado."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Como vocês lidam com mudanças no desejo ou na libido ao longo do tempo?",
+        "opcoes": {
+          "construtiva": "Com paciência, diálogo e buscando soluções juntos como um time.",
+          "neutra": "Ficamos frustrados, mas não sabemos como lidar com isso.",
+          "destrutiva": "Isso se torna uma fonte de culpa, cobrança e mais distanciamento."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Na relação íntima, seu foco principal é dar prazer ao outro ou apenas receber?",
+        "opcoes": {
+          "construtiva": "Meu maior prazer é ver o outro feliz; é uma via de mão dupla.",
+          "neutra": "Penso nos dois, mas às vezes sou mais focado(a) em mim.",
+          "destrutiva": "A intimidade é majoritariamente focada no meu próprio prazer."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você contribui ativamente para criar um ambiente relaxado e propício para a intimidade?",
+        "opcoes": {
+          "construtiva": "Sim, ajudo a diminuir o estresse do dia e preparo o ambiente.",
+          "neutra": "Espero que o clima simplesmente aconteça, sem muita preparação.",
+          "destrutiva": "Sou uma fonte de estresse que acaba minando qualquer chance de intimidade."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "A intimidade de vocês é uma celebração da união ou uma mera satisfação de necessidades físicas?",
+        "opcoes": {
+          "construtiva": "É uma celebração que nos enche de alegria e fortalece nossa parceria.",
+          "neutra": "É uma mistura dos dois, dependendo do dia.",
+          "destrutiva": "É basicamente para satisfazer uma necessidade física, com pouco significado."
+        }
+      }
+    ]
+  },
+  "familia": {
+    "area_nome": "Família & Convivência Doméstica",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "O ambiente da sua casa transmite uma sensação de paz e previsibilidade ou de caos e instabilidade?",
+        "opcoes": {
+          "construtiva": "Nosso lar é um refúgio de paz, com rotinas e responsabilidades claras para todos.",
+          "neutra": "Temos dias bons, mas a desorganização e os imprevistos geram estresse com frequência.",
+          "destrutiva": "Vivemos em um ambiente de tensão constante, onde o caos e as brigas são a norma."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Como a família lida com as responsabilidades domésticas (limpeza, contas, organização)?",
+        "opcoes": {
+          "construtiva": "As tarefas são divididas de forma justa e todos colaboram para manter a ordem.",
+          "neutra": "A responsabilidade recai sobre uma ou duas pessoas, gerando sobrecarga e reclamação.",
+          "destrutiva": "As tarefas são motivo de brigas constantes, cobranças e ressentimento."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Quando um conflito sobre a convivência surge, como vocês resolvem?",
+        "opcoes": {
+          "construtiva": "Conversamos com calma e respeito, buscando uma solução que funcione para todos.",
+          "neutra": "Evitamos o conflito, engolimos sapos e deixamos a tensão se acumular.",
+          "destrutiva": "A conversa vira uma explosão de acusações, gritos e portas batendo."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Vocês criam momentos de diversão e descontração em casa para quebrar a rotina?",
+        "opcoes": {
+          "construtiva": "Sim, temos noites de jogos, sessões de cinema ou jantares temáticos para nos divertirmos.",
+          "neutra": "Às vezes fazemos algo diferente, mas geralmente cada um fica no seu canto (celular, TV).",
+          "destrutiva": "A convivência é monótona e pesada; não há espaço para leveza ou alegria."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Como vocês lidam com o tédio ou a monotonia da vida doméstica?",
+        "opcoes": {
+          "construtiva": "Usamos a criatividade para mudar um móvel de lugar, cozinhar algo novo ou iniciar um projeto em família.",
+          "neutra": "Reclamamos da rotina, mas não fazemos nada de concreto para mudá-la.",
+          "destrutiva": "Buscamos fugas individuais na rua, no trabalho excessivo ou em vícios digitais."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "As conversas em família são variadas e interessantes ou giram sempre em torno dos mesmos problemas?",
+        "opcoes": {
+          "construtiva": "Conversamos sobre sonhos, notícias, aprendizados e assuntos diversos.",
+          "neutra": "Nossas conversas são quase sempre sobre problemas, contas e obrigações.",
+          "destrutiva": "Quase não conversamos; o silêncio ou a TV dominam o ambiente."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que seu papel e seus esforços dentro de casa são reconhecidos e valorizados?",
+        "opcoes": {
+          "construtiva": "Sim, sinto que minha contribuição é vista e apreciada por todos.",
+          "neutra": "Às vezes recebo um 'obrigado', mas geralmente meu esforço passa despercebido.",
+          "destrutiva": "Sinto-me invisível, desvalorizado(a) ou como se fosse apenas minha obrigação."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "As regras e os valores da casa são claros e respeitados por todos os membros?",
+        "opcoes": {
+          "construtiva": "Sim, temos valores bem definidos que guiam nossa convivência e nos dão orgulho.",
+          "neutra": "Existem regras, mas elas são flexíveis demais ou ignoradas por alguns.",
+          "destrutiva": "Cada um tem sua própria lei; não há um senso de identidade ou propósito familiar."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que sua família te impulsiona a ser uma pessoa melhor?",
+        "opcoes": {
+          "construtiva": "Com certeza, o apoio e o exemplo em casa me fazem querer ser melhor a cada dia.",
+          "neutra": "Minha família não interfere muito no meu desenvolvimento pessoal.",
+          "destrutiva": "O ambiente em casa me puxa para baixo, com críticas e falta de apoio."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Como é a qualidade do tempo que vocês passam juntos em casa?",
+        "opcoes": {
+          "construtiva": "Temos momentos de qualidade, com presença, conversas e afeto genuíno.",
+          "neutra": "Estamos no mesmo espaço físico, mas cada um está mentalmente em outro lugar.",
+          "destrutiva": "Evitamos passar tempo juntos para não gerar conflito."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Vocês conseguem expressar afeto (abraços, palavras de carinho, elogios) no dia a dia?",
+        "opcoes": {
+          "construtiva": "Sim, o afeto é uma linguagem comum e natural em nossa casa.",
+          "neutra": "Somos mais reservados; o afeto é demonstrado em ocasiões especiais.",
+          "destrutiva": "O ambiente é frio e distante; não há demonstrações de carinho."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Quando alguém da família está passando por um momento difícil, qual é a reação dos outros?",
+        "opcoes": {
+          "construtiva": "Nos unimos para oferecer apoio, escuta e ajuda prática.",
+          "neutra": "Cada um lida com seus problemas de forma individual.",
+          "destrutiva": "Há julgamento, crítica ou indiferença ao sofrimento do outro."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "A família como um todo está evoluindo, aprendendo com os erros e melhorando a convivência?",
+        "opcoes": {
+          "construtiva": "Sim, usamos os desafios para crescer e fortalecer nossos laços.",
+          "neutra": "Estamos estagnados, repetindo os mesmos erros e padrões há anos.",
+          "destrutiva": "Sentimos que a convivência está piorando com o tempo."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês buscam conhecimento para melhorar a vida em família (livros, cursos, terapia)?",
+        "opcoes": {
+          "construtiva": "Sim, estamos sempre abertos a aprender e aplicar novas ferramentas.",
+          "neutra": "Acreditamos que 'família é assim mesmo' e não buscamos ajuda externa.",
+          "destrutiva": "Temos orgulho demais para admitir que precisamos de ajuda para melhorar."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Como vocês lidam com as diferentes fases da vida (filhos crescendo, pais envelhecendo, etc.)?",
+        "opcoes": {
+          "construtiva": "Nos adaptamos juntos, com diálogo e apoio mútuo para enfrentar as novas fases.",
+          "neutra": "Sentimos dificuldade em nos adaptar, gerando atrito e resistência à mudança.",
+          "destrutiva": "As transições de fase são traumáticas e quebram a harmonia da família."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Você se sente feliz em servir sua família, ou vê as tarefas domésticas apenas como uma obrigação?",
+        "opcoes": {
+          "construtiva": "Sinto alegria em cuidar do meu lar e das pessoas que amo; é uma forma de serviço.",
+          "neutra": "Faço minha parte, mas vejo como uma obrigação cansativa.",
+          "destrutiva": "Sinto raiva e ressentimento por ter que fazer tudo sozinho(a)."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "A sua família, como unidade, contribui para a vida de outras pessoas ou para a comunidade?",
+        "opcoes": {
+          "construtiva": "Sim, nos envolvemos juntos em projetos sociais, na igreja ou ajudando vizinhos.",
+          "neutra": "Ajudamos outras pessoas esporadicamente, quando surge a oportunidade.",
+          "destrutiva": "Estamos tão focados em nossos próprios problemas que não conseguimos olhar para fora."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Dentro de casa, você se esforça para ser uma fonte de energia positiva, encorajamento e paz?",
+        "opcoes": {
+          "construtiva": "Sim, assumo a responsabilidade de ser um pilar de positividade e apoio.",
+          "neutra": "Meu humor varia muito; às vezes ajudo, outras vezes sou o motivo do estresse.",
+          "destrutiva": "Geralmente sou a fonte da crítica, da reclamação e da energia negativa no lar."
+        }
+      }
+    ]
+  },
+  "financas": {
+    "area_nome": "Finanças & Segurança Material",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Quando um boleto inesperado ou uma despesa alta aparece, qual é sua reação emocional?",
+        "opcoes": {
+          "construtiva": "Fico tranquilo, pois tenho uma reserva de emergência e um plano para lidar com imprevistos.",
+          "neutra": "Fico preocupado e preciso reorganizar as contas, mas geralmente dou um jeito.",
+          "destrutiva": "Entro em pânico, perco o sono e isso gera brigas e estresse em casa."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Como você descreveria seu controle sobre o dinheiro que entra e sai todo mês?",
+        "opcoes": {
+          "construtiva": "Totalmente organizado; sei para onde vai cada real e sigo um orçamento.",
+          "neutra": "Vou pagando as contas conforme chegam e tento ver o que sobra no final.",
+          "destrutiva": "Não tenho controle; quando vejo, o dinheiro acabou e já estou usando o limite do cartão."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Você e seu parceiro(a) ou família conversam abertamente sobre finanças, dívidas e planos?",
+        "opcoes": {
+          "construtiva": "Sim, temos total transparência e tomamos as decisões financeiras juntos.",
+          "neutra": "Conversamos sobre o básico, mas evitamos assuntos delicados como dívidas ou investimentos.",
+          "destrutiva": "É um assunto proibido que sempre gera briga, ou escondemos gastos um do outro."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Quando você quer se dar um 'mimo' ou sentir uma emoção, qual sua relação com o dinheiro?",
+        "opcoes": {
+          "construtiva": "Busco experiências que agregam (viagem, curso) e que estão dentro do meu planejamento.",
+          "neutra": "Compro algo que desejo, mesmo que não estivesse planejado, mas tento não exagerar.",
+          "destrutiva": "Gasto por impulso com compras, iFood, jogos de aposta ou PIX para sentir um alívio momentâneo."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Como você usa o cartão de crédito e as opções de parcelamento?",
+        "opcoes": {
+          "construtiva": "De forma estratégica, para acumular benefícios e apenas para compras planejadas.",
+          "neutra": "Uso para compras maiores, mas às vezes perco o controle de quantas parcelas já tenho.",
+          "destrutiva": "É uma extensão da minha renda; vivo pagando o mínimo ou rolando dívidas."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Sua vida financeira tem espaço para lazer e diversão ou é só para pagar contas?",
+        "opcoes": {
+          "construtiva": "Sim, tenho uma parte do meu orçamento dedicada a lazer e experiências novas.",
+          "neutra": "O lazer acontece quando sobra dinheiro, o que é raro.",
+          "destrutiva": "Qualquer gasto com lazer gera culpa, então evito ou gasto escondido."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que seu sucesso financeiro (ou a falta dele) define quem você é?",
+        "opcoes": {
+          "construtiva": "Não, meu valor está na minha identidade e caráter; o dinheiro é só uma ferramenta.",
+          "neutra": "Racionalmente sei que não, mas me sinto inferior quando estou sem dinheiro.",
+          "destrutiva": "Totalmente. Preciso mostrar que tenho dinheiro (com carro, roupas, viagens) para me sentir importante."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Você sente orgulho da forma como ganha e administra seu dinheiro?",
+        "opcoes": {
+          "construtiva": "Sim, sinto que meu dinheiro vem de um trabalho honesto e é administrado com sabedoria.",
+          "neutra": "Tenho orgulho do meu trabalho, mas vergonha da minha desorganização financeira.",
+          "destrutiva": "Sinto vergonha ou culpa, seja pela origem do dinheiro ou pela forma como o gasto."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Na sua família ou círculo social, você é visto como uma referência de responsabilidade financeira?",
+        "opcoes": {
+          "construtiva": "Sim, as pessoas me procuram para pedir conselhos sobre finanças.",
+          "neutra": "Sou visto como alguém que 'se vira', mas não como um exemplo a ser seguido.",
+          "destrutiva": "Sou conhecido como o 'descontrolado' ou a pessoa que está sempre pedindo ajuda."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "O dinheiro tem sido uma fonte de união ou de conflito nos seus relacionamentos mais próximos?",
+        "opcoes": {
+          "construtiva": "É uma fonte de união; construímos planos e sonhos juntos.",
+          "neutra": "É um tema neutro, mas que às vezes gera discussões pontuais.",
+          "destrutiva": "É a principal causa de brigas, desconfiança e distanciamento."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Como você reage quando um amigo ou familiar pede ajuda financeira?",
+        "opcoes": {
+          "construtiva": "Analiso se posso ajudar sem me prejudicar e estabeleço limites claros, oferecendo também apoio de outras formas.",
+          "neutra": "Empresto por impulso para não parecer egoísta, mesmo que isso me aperte.",
+          "destrutiva": "Digo 'não' de forma ríspida ou empresto e depois me arrependo, gerando ressentimento."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Você se sente confortável para compartilhar suas dificuldades financeiras com alguém de confiança?",
+        "opcoes": {
+          "construtiva": "Sim, tenho pessoas com quem posso ser vulnerável e pedir ajuda sem julgamento.",
+          "neutra": "Guardo para mim, pois tenho vergonha de admitir que estou com problemas.",
+          "destrutiva": "Reclamo das minhas finanças para todos, mas como forma de vitimismo, não para buscar solução."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Com que frequência você investe tempo para aprender sobre finanças pessoais, investimentos ou novas formas de renda?",
+        "opcoes": {
+          "construtiva": "Constantemente; leio livros, sigo especialistas e aplico o que aprendo.",
+          "neutra": "Vejo alguns vídeos ou posts, mas não coloco muito em prática.",
+          "destrutiva": "Acho o assunto chato e complicado, prefiro não pensar nisso."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Você está ativamente trabalhando para aumentar sua renda ou seu valor no mercado?",
+        "opcoes": {
+          "construtiva": "Sim, estou desenvolvendo novas habilidades, buscando promoções ou criando novas fontes de renda.",
+          "neutra": "Penso em fazer isso, mas não sei por onde começar ou me falta disciplina.",
+          "destrutiva": "Estou acomodado(a) na minha situação atual, mesmo que insatisfeito(a)."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Olhando para trás, sua situação financeira melhorou nos últimos dois anos?",
+        "opcoes": {
+          "construtiva": "Sim, vejo um progresso claro no meu patrimônio, organização e mentalidade.",
+          "neutra": "Estou mais ou menos na mesma, sem grandes perdas ou ganhos.",
+          "destrutiva": "Piorou; minhas dívidas aumentaram e minha renda diminuiu ou estagnou."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Você pratica a generosidade (dízimo, ofertas, doações) de forma consistente e planejada?",
+        "opcoes": {
+          "construtiva": "Sim, a generosidade é um pilar do meu orçamento e sinto alegria em contribuir.",
+          "neutra": "Ajudo quando alguém pede ou quando me sinto emocionalmente tocado, mas sem planejamento.",
+          "destrutiva": "Acredito que preciso resolver todos os meus problemas primeiro antes de pensar em ajudar os outros."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você usa seu dinheiro para abençoar e criar boas experiências para as pessoas que ama?",
+        "opcoes": {
+          "construtiva": "Sim, sinto prazer em usar meus recursos para proporcionar alegria e segurança para minha família e amigos.",
+          "neutra": "Gostaria de fazer mais, mas sinto que o dinheiro nunca é suficiente.",
+          "destrutiva": "Uso o dinheiro como forma de controle ou para comprar afeto, não como um presente genuíno."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Seus planos financeiros incluem metas que vão além de você, como ajudar a comunidade, a igreja ou uma causa?",
+        "opcoes": {
+          "construtiva": "Sim, tenho metas claras de contribuição e legado no meu planejamento de longo prazo.",
+          "neutra": "Penso que seria legal fazer isso um dia, quando eu for 'rico'.",
+          "destrutiva": "Meu foco é 100% em acumular para mim mesmo e garantir meu próprio futuro."
+        }
+      }
+    ]
+  },
+  "trabalho": {
+    "area_nome": "Trabalho, Carreira & Negócios",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Pensando na sua estabilidade profissional e financeira, como você se sente hoje?",
+        "opcoes": {
+          "construtiva": "Sinto-me seguro(a); tenho um plano, uma reserva financeira e minhas habilidades são valorizadas, o que me dá confiança.",
+          "neutra": "Estou estável por enquanto, mas me preocupo com o futuro e não tenho um plano B sólido.",
+          "destrutiva": "Vivo com uma ansiedade constante, com medo de ser demitido(a) ou de não ter clientes no próximo mês."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Como você lida com a pressão por resultados e a sobrecarga no seu dia a dia de trabalho?",
+        "opcoes": {
+          "construtiva": "Com organização e limites claros; sei priorizar, dizer 'não' quando necessário e proteger meu tempo de descanso.",
+          "neutra": "Tento dar conta de tudo, mas frequentemente me sinto esgotado(a) e levo trabalho para casa.",
+          "destrutiva": "Estou constantemente apagando incêndios, o que me leva ao burnout e afeta minha saúde e família."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Seu ambiente de trabalho (incluindo seu chefe e colegas) é uma fonte de segurança psicológica ou de estresse?",
+        "opcoes": {
+          "construtiva": "É um ambiente de confiança, onde posso dar minha opinião e errar sem medo de humilhação.",
+          "neutra": "É um ambiente neutro, mas há fofocas e uma certa desconfiança que me fazem pisar em ovos.",
+          "destrutiva": "É um ambiente tóxico, com chefes abusivos, colegas falsos ou uma pressão psicológica insustentável."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Seu trabalho oferece desafios que te estimulam ou você se sente preso em uma rotina monótona?",
+        "opcoes": {
+          "construtiva": "Estou sempre aprendendo e me envolvendo em projetos diferentes que me tiram da zona de conforto.",
+          "neutra": "Há alguns desafios, mas a maior parte do meu dia é repetitiva e previsível.",
+          "destrutiva": "Sinto que faço a mesma coisa todos os dias; meu trabalho se tornou uma fonte de tédio e desânimo."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Você tem autonomia para testar novas ideias e formas de trabalhar?",
+        "opcoes": {
+          "construtiva": "Sim, tenho liberdade para inovar e sou encorajado(a) a encontrar soluções criativas.",
+          "neutra": "Tenho alguma liberdade, mas preciso seguir processos rígidos e raramente posso sair do script.",
+          "destrutiva": "Nenhuma. Sou apenas um executor de tarefas e qualquer tentativa de inovação é vista com desconfiança."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Fora do seu escopo principal, você busca novas experiências (networking, eventos, cursos) que arejem sua carreira?",
+        "opcoes": {
+          "construtiva": "Sim, participo ativamente de eventos e me conecto com pessoas de outras áreas para ampliar minha visão.",
+          "neutra": "Penso em fazer isso, mas a falta de tempo ou a preguiça geralmente me impedem.",
+          "destrutiva": "Estou tão focado(a) no meu trabalho que não tenho energia para mais nada."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que seu trabalho tem um propósito e que sua contribuição é genuinamente importante?",
+        "opcoes": {
+          "construtiva": "Sim, vejo claramente como meu esforço impacta positivamente a vida de outras pessoas ou os resultados da empresa.",
+          "neutra": "Sei que meu trabalho é necessário, mas não consigo enxergar um significado maior nele.",
+          "destrutiva": "Sinto que meu trabalho é irrelevante e que eu sou apenas um número ou uma peça facilmente substituível."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Você recebe reconhecimento justo pelo seu esforço e dedicação?",
+        "opcoes": {
+          "construtiva": "Sim, sou reconhecido(a) de forma consistente, seja com feedback, promoções ou novas oportunidades.",
+          "neutra": "O reconhecimento é raro; acontece apenas quando faço algo excepcional.",
+          "destrutiva": "Sinto que meu esforço é invisível ou que outros levam o crédito pelo meu trabalho."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Você sente orgulho de dizer onde trabalha e o que faz?",
+        "opcoes": {
+          "construtiva": "Sim, tenho muito orgulho, pois meu trabalho está alinhado com meus valores pessoais.",
+          "neutra": "É apenas um trabalho; não sinto orgulho nem vergonha.",
+          "destrutiva": "Sinto vergonha ou preciso 'enfeitar' o que faço para parecer mais importante."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Como é seu relacionamento com seus colegas de trabalho e liderança?",
+        "opcoes": {
+          "construtiva": "Tenho relacionamentos de confiança e parceria; sinto que faço parte de um time.",
+          "neutra": "É um relacionamento estritamente profissional; mantemos uma distância segura.",
+          "destrutiva": "O ambiente é de competição, falsidade e isolamento; não confio em ninguém."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Você se sente à vontade para pedir ajuda ou compartilhar uma dificuldade no trabalho?",
+        "opcoes": {
+          "construtiva": "Sim, sei que serei apoiado(a) e que não serei visto(a) como fraco(a) ou incompetente.",
+          "neutra": "Prefiro tentar resolver tudo sozinho(a) para não incomodar ou demonstrar fraqueza.",
+          "destrutiva": "Pedir ajuda é um sinal de fraqueza e pode ser usado contra mim no futuro."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Seu trabalho te conecta com pessoas que você admira e com quem gosta de interagir?",
+        "opcoes": {
+          "construtiva": "Sim, me sinto energizado(a) pelas interações e aprendo muito com as pessoas ao meu redor.",
+          "neutra": "As interações são neutras, apenas parte do protocolo profissional.",
+          "destrutiva": "As interações são desgastantes e prefiro trabalhar isolado(a) sempre que possível."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Você sente que está se desenvolvendo e se tornando um profissional melhor?",
+        "opcoes": {
+          "construtiva": "Claramente sim; estou constantemente aprendendo, assumindo novos desafios e melhorando minhas habilidades.",
+          "neutra": "Sinto que estou estagnado(a), fazendo as mesmas coisas e sem um plano de desenvolvimento claro.",
+          "destrutiva": "Sinto que estou regredindo, ficando desatualizado(a) e perdendo valor no mercado."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "A empresa ou seu negócio investe no seu desenvolvimento (com treinamentos, feedbacks, mentoria)?",
+        "opcoes": {
+          "construtiva": "Sim, o crescimento é incentivado e há recursos disponíveis para meu desenvolvimento.",
+          "neutra": "O desenvolvimento é de minha total responsabilidade; não há incentivo ou investimento da empresa.",
+          "destrutiva": "Qualquer tentativa de crescimento é vista como uma ameaça ou perda de tempo para as tarefas atuais."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Como você lida com os erros e feedbacks no trabalho?",
+        "opcoes": {
+          "construtiva": "Eu os vejo como oportunidades de aprendizado e os uso para ajustar minha rota e melhorar.",
+          "neutra": "Fico na defensiva no início, mas depois reflito sobre o que foi dito.",
+          "destrutiva": "Levo para o lado pessoal, fico remoendo o erro ou culpo os outros."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Além do seu salário, você sente que seu trabalho contribui para algo maior que você mesmo?",
+        "opcoes": {
+          "construtiva": "Sim, sinto que meu trabalho ajuda a resolver um problema real da sociedade ou melhora a vida dos clientes.",
+          "neutra": "Meu foco é entregar minhas tarefas; não penso muito no impacto final.",
+          "destrutiva": "Sinto que meu trabalho é fútil ou até prejudicial de alguma forma."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você dedica tempo para ajudar no desenvolvimento de colegas ou compartilhar seu conhecimento?",
+        "opcoes": {
+          "construtiva": "Sim, sinto prazer em mentorar outros e vejo o sucesso deles como o meu.",
+          "neutra": "Ajudo quando me pedem, mas não procuro ativamente oportunidades para ensinar.",
+          "destrutiva": "Guardo meu conhecimento para mim, pois vejo os outros como concorrentes."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Você é uma pessoa que propõe melhorias e ajuda a construir um ambiente de trabalho melhor para todos?",
+        "opcoes": {
+          "construtiva": "Sim, estou sempre buscando formas de otimizar processos e melhorar o clima da equipe.",
+          "neutra": "Apenas executo minhas tarefas e não me envolvo em questões do ambiente.",
+          "destrutiva": "Sou uma fonte de reclamação e pessimismo, focando apenas nos problemas."
+        }
+      }
+    ]
+  },
+  "saude-emocional": {
+    "area_nome": "Saúde Emocional & Mentalidade",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Quando emoções difíceis (ansiedade, tristeza, raiva) surgem, qual é sua reação mais comum?",
+        "opcoes": {
+          "construtiva": "Acolho a emoção, respiro para entender o que ela sinaliza e confio na minha capacidade de lidar com ela.",
+          "neutra": "Tento ignorar e me ocupar com trabalho ou tarefas para não pensar no assunto.",
+          "destrutiva": "Entro em pânico, me afogo em pensamentos catastróficos ou busco uma fuga imediata (comida, celular, compras)."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Como você lida com a sensação de instabilidade emocional ou mudanças de humor?",
+        "opcoes": {
+          "construtiva": "Recorro a rotinas que me ancoram (exercício, oração, sono) e converso com pessoas de confiança.",
+          "neutra": "Espero passar sozinho, aceitando que 'são fases', sem fazer nada a respeito.",
+          "destrutiva": "Me isolo completamente ou desconto minha instabilidade nos outros com irritação e impaciência."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "O que te traz uma sensação de paz e controle sobre sua própria mente?",
+        "opcoes": {
+          "construtiva": "Práticas consistentes de autoconhecimento, espiritualidade e a imposição de limites saudáveis.",
+          "neutra": "A sensação de que as contas estão pagas e as tarefas externas estão em dia.",
+          "destrutiva": "Apenas quando consigo me distrair o suficiente para não ter que encarar meus pensamentos."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Quando o tédio ou o vazio emocional aparecem, onde você busca estímulo?",
+        "opcoes": {
+          "construtiva": "Em atividades que me desafiam e me conectam com meus valores (um hobby, um esporte, uma boa conversa).",
+          "neutra": "Fico pulando de uma rede social para outra ou zapeando canais, buscando algo que me prenda a atenção.",
+          "destrutiva": "Em fontes de dopamina barata e de alto risco: pornografia, jogos de aposta, flertes online ou compras compulsivas."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Sua mente busca por novos aprendizados e perspectivas ou está presa em pensamentos repetitivos?",
+        "opcoes": {
+          "construtiva": "Sou curioso(a), gosto de aprender coisas novas que desafiam minhas crenças e expandem minha visão de mundo.",
+          "neutra": "Consumo muita informação superficial (notícias, fofocas), mas com pouca profundidade.",
+          "destrutiva": "Minha mente é uma 'vitrola quebrada', repetindo os mesmos medos, mágoas e preocupações todos os dias."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Como você lida com a necessidade de 'sentir algo' quando a vida parece monótona?",
+        "opcoes": {
+          "construtiva": "Crio uma experiência positiva intencional: ouço uma música que me eleva, caminho na natureza, visito um amigo.",
+          "neutra": "Espero que algum estímulo externo (um filme, uma série) me tire desse estado.",
+          "destrutiva": "Provoco um drama ou uma discussão desnecessária para sentir a adrenalina do conflito."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que sua história de vida, com suas dores e superações, te torna uma pessoa única e forte?",
+        "opcoes": {
+          "construtiva": "Sim, vejo minhas cicatrizes como medalhas que me deram sabedoria e resiliência.",
+          "neutra": "Tento não pensar no passado para não sofrer de novo.",
+          "destrutiva": "Sinto vergonha da minha história e me vejo como alguém 'quebrado(a)' ou com defeito."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Sua autoestima depende da validação externa (elogios, curtidas) ou de um senso interno de valor?",
+        "opcoes": {
+          "construtiva": "Meu valor é inegociável e vem de quem eu sou, não do que os outros pensam ou dizem.",
+          "neutra": "Sei que não deveria depender, mas um dia sem reconhecimento me deixa inseguro(a).",
+          "destrutiva": "Sou viciado(a) em aprovação; um comentário negativo ou a indiferença de alguém acaba com o meu dia."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Você se posiciona e defende suas opiniões ou se cala para ser aceito(a) e evitar conflitos?",
+        "opcoes": {
+          "construtiva": "Expresso minhas opiniões com respeito, mesmo que discordem de mim, pois minha voz importa.",
+          "neutra": "Só dou minha opinião se eu tiver 100% de certeza e se o ambiente for totalmente seguro.",
+          "destrutiva": "Engulo minhas opiniões e concordo com a maioria para me sentir parte do grupo."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Quando você se sente mal, sua tendência é se conectar com alguém ou se isolar?",
+        "opcoes": {
+          "construtiva": "Busco me conectar com pessoas seguras, compartilhando minha vulnerabilidade para receber apoio.",
+          "neutra": "Quero me conectar, mas tenho medo de incomodar, então geralmente me isolo.",
+          "destrutiva": "Me isolo completamente e construo um muro, afastando quem tenta se aproximar."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Como você se conecta consigo mesmo(a), com seus próprios sentimentos e necessidades?",
+        "opcoes": {
+          "construtiva": "Tenho momentos de silêncio e autoanálise (diário, oração, meditação) para me ouvir.",
+          "neutra": "Só percebo o que estou sentindo quando a emoção já explodiu.",
+          "destrutiva": "Estou tão ocupado(a) e distraído(a) que não tenho a menor ideia do que se passa dentro de mim."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Seus relacionamentos são fontes de energia e apoio ou de desgaste e ansiedade?",
+        "opcoes": {
+          "construtiva": "Meus relacionamentos mais próximos são meu porto seguro e minha maior fonte de força.",
+          "neutra": "Tenho relacionamentos bons, mas também alguns que drenam minha energia constantemente.",
+          "destrutiva": "A maioria dos meus relacionamentos é marcada por ansiedade, cobrança e drama."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Como você encara os feedbacks negativos ou as críticas sobre seu comportamento?",
+        "opcoes": {
+          "construtiva": "Agradeço e analiso com humildade, vendo como uma oportunidade de ouro para crescer.",
+          "neutra": "Fico na defensiva no início, mas depois de um tempo consigo refletir sobre o ponto.",
+          "destrutiva": "Levo para o lado pessoal, fico com raiva e ataco quem me criticou ou me fecho na mágoa."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Você busca ativamente entender e curar suas feridas emocionais do passado?",
+        "opcoes": {
+          "construtiva": "Sim, invisto em terapia, mentoria ou estudos para me tornar uma pessoa emocionalmente mais livre.",
+          "neutra": "Penso que o tempo cura tudo e evito mexer no que já passou.",
+          "destrutiva": "Uso minhas feridas do passado como uma justificativa para meus comportamentos ruins hoje."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você está se tornando uma pessoa mais paciente, resiliente e emocionalmente inteligente?",
+        "opcoes": {
+          "construtiva": "Sim, vejo um progresso claro na minha capacidade de gerenciar minhas emoções e reagir melhor aos desafios.",
+          "neutra": "Sinto que estou estagnado(a), reagindo da mesma forma aos mesmos gatilhos de sempre.",
+          "destrutiva": "Sinto que estou mais impaciente, reativo(a) e frágil emocionalmente do que antes."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Você usa sua inteligência emocional para ajudar a acalmar ambientes e resolver conflitos?",
+        "opcoes": {
+          "construtiva": "Sim, frequentemente sou a pessoa que traz paz, escuta e ajuda os outros a encontrarem um meio-termo.",
+          "neutra": "Fico no meu canto e não me envolvo para não piorar a situação.",
+          "destrutiva": "Sem querer, coloco mais lenha na fogueira com comentários ou tomando partido."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você compartilha o que aprende sobre saúde mental e emocional para ajudar outras pessoas?",
+        "opcoes": {
+          "construtiva": "Sim, compartilho minhas superações e aprendizados para encorajar amigos e familiares em suas jornadas.",
+          "neutra": "Guardo para mim, pois acho que é um assunto muito pessoal.",
+          "destrutiva": "Uso meu conhecimento para 'diagnosticar' ou criticar o comportamento dos outros."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Ser uma pessoa emocionalmente estável é importante para você por causa do impacto positivo que isso gera em quem você ama?",
+        "opcoes": {
+          "construtiva": "Com certeza. Minha maior motivação para ser melhor é poder ser um porto seguro para minha família e amigos.",
+          "neutra": "Busco estabilidade para meu próprio bem-estar, sem pensar muito no impacto nos outros.",
+          "destrutiva": "Acredito que cada um é responsável por suas próprias emoções e não me sinto responsável pelo impacto que causo."
+        }
+      }
+    ]
+  },
+  "habitos-vicios": {
+    "area_nome": "Hábitos, Telas & Vícios Modernos",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Quando você se sente ansioso(a) ou sobrecarregado(a), qual é sua primeira reação com o celular?",
+        "opcoes": {
+          "construtiva": "Uso um app de meditação, ouço uma música calma ou simplesmente coloco o celular de lado para respirar.",
+          "neutra": "Abro uma rede social familiar ou assisto a um vídeo leve para 'desligar' a mente por um tempo.",
+          "destrutiva": "Mergulho na rolagem infinita do Instagram/TikTok como uma anestesia, perdendo a noção do tempo."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Seus hábitos digitais te dão uma sensação de controle sobre a vida ou te tornam mais ansioso(a)?",
+        "opcoes": {
+          "construtiva": "Uso a tecnologia para organizar minha vida (agenda, finanças), o que me dá paz e clareza.",
+          "neutra": "Checo notícias e notificações constantemente para me sentir 'informado(a)', mas isso às vezes aumenta minha ansiedade.",
+          "destrutiva": "A necessidade de checar tudo (mensagens, e-mails, redes) me controla e gera um medo constante de estar perdendo algo (FOMO)."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Como você lida com a incerteza ou o silêncio no seu dia?",
+        "opcoes": {
+          "construtiva": "Aproveito esses momentos para refletir, orar ou simplesmente não fazer nada, encontrando paz no silêncio.",
+          "neutra": "Preencho qualquer momento de silêncio com um podcast, um vídeo ou música de fundo.",
+          "destrutiva": "Sinto um pânico do silêncio e preciso preenchê-lo imediatamente com qualquer estímulo digital para não encarar meus pensamentos."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Quando o tédio bate, onde você busca por novidade e estímulo?",
+        "opcoes": {
+          "construtiva": "Busco um documentário interessante, um curso rápido sobre um novo hobby ou uma conversa real com um amigo.",
+          "neutra": "Fico pulando de story em story ou de vídeo curto em vídeo curto, buscando algo que me prenda a atenção.",
+          "destrutiva": "Recorro a pornografia, jogos de aposta online ou discussões em redes sociais para sentir uma descarga de adrenalina."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Seu consumo de conteúdo online é intencional ou aleatório?",
+        "opcoes": {
+          "construtiva": "Sigo perfis e canais que me desafiam e ensinam coisas novas, expandindo meu mundo.",
+          "neutra": "Deixo o algoritmo me levar, consumindo o que aparece na minha frente sem muito critério.",
+          "destrutiva": "Sou viciado(a) na surpresa da próxima notificação, do próximo vídeo, da próxima foto, sem nenhum filtro."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Você cria novas experiências na vida real ou busca a maior parte da sua diversão nas telas?",
+        "opcoes": {
+          "construtiva": "Uso as telas para planejar experiências reais (viagens, encontros, passeios), mas a diversão acontece offline.",
+          "neutra": "Minha diversão se divide entre sair com amigos e maratonar séries ou jogar online.",
+          "destrutiva": "Prefiro a variedade e a emoção do mundo digital, pois a vida real parece lenta e sem graça em comparação."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você usa as redes sociais para construir uma identidade que te orgulha ou para projetar uma vida que não é sua?",
+        "opcoes": {
+          "construtiva": "Uso as redes para compartilhar minhas paixões, aprendizados e valores de forma autêntica.",
+          "neutra": "Posto apenas os 'melhores momentos', criando uma versão editada e mais interessante da minha vida.",
+          "destrutiva": "Sinto que preciso manter um personagem online; minha identidade digital é uma fonte de ansiedade e pressão."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Como a comparação com a vida dos outros nas redes sociais afeta seu senso de valor?",
+        "opcoes": {
+          "construtiva": "Uso a história dos outros como inspiração, mas meu senso de valor vem de dentro e da minha própria jornada.",
+          "neutra": "Sei que não devo me comparar, mas às vezes me sinto inadequado(a) ou para trás na vida.",
+          "destrutiva": "A comparação é constante e destrói minha autoestima, me fazendo sentir que minha vida não tem valor."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Você se sente importante por quem você é ou pelo número de curtidas e seguidores que possui?",
+        "opcoes": {
+          "construtiva": "Minha importância não é negociável e não depende de métricas de vaidade.",
+          "neutra": "Não admito, mas confesso que um post com baixo engajamento afeta meu humor.",
+          "destrutiva": "Sou viciado(a) em validação digital; minha autoestima sobe e desce conforme a atenção que recebo online."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Suas interações online te fazem sentir mais conectado(a) ou mais solitário(a)?",
+        "opcoes": {
+          "construtiva": "Uso as redes para fortalecer laços reais, marcar encontros e manter contato genuíno com quem amo.",
+          "neutra": "Tenho muitos 'amigos' online, mas poucas conexões profundas e reais.",
+          "destrutiva": "Troquei a profundidade das conversas cara a cara pela superficialidade de centenas de interações vazias."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Quando você precisa de apoio emocional, você recorre a uma pessoa real ou a uma comunidade online anônima?",
+        "opcoes": {
+          "construtiva": "Procuro um amigo de confiança, meu parceiro(a) ou um familiar para uma conversa honesta.",
+          "neutra": "Desabafo em um grupo online, o que me dá um alívio momentâneo, mas não substitui um abraço.",
+          "destrutiva": "Me escondo atrás de um avatar e busco conselhos de estranhos, pois tenho medo de ser vulnerável com quem me conhece."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "O tempo que você passa nas telas está te aproximando ou te afastando das pessoas que vivem com você?",
+        "opcoes": {
+          "construtiva": "Estabelecemos limites claros (como jantares sem celular) para priorizar nossa conexão.",
+          "neutra": "Frequentemente, estamos no mesmo cômodo, mas cada um imerso em sua própria tela.",
+          "destrutiva": "O celular se tornou um muro entre mim e minha família, gerando brigas e um profundo sentimento de solidão."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Você usa seu tempo de tela para aprender habilidades novas ou para consumir conteúdo que não agrega em nada?",
+        "opcoes": {
+          "construtiva": "Dedico uma parte do meu tempo online para fazer cursos, ler artigos e aprender coisas que me fazem crescer.",
+          "neutra": "Assisto a muitos vídeos de 'faça você mesmo' ou tutoriais, mas raramente coloco em prática.",
+          "destrutiva": "Meu tempo de tela é quase 100% consumido por entretenimento passivo, fofocas e conteúdo inútil."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Seus hábitos digitais estão te tornando uma pessoa mais disciplinada ou mais procrastinadora?",
+        "opcoes": {
+          "construtiva": "Uso a tecnologia para organizar minhas tarefas, criar disciplina e monitorar meu progresso em metas importantes.",
+          "neutra": "Tento focar, mas uma notificação é suficiente para me tirar do eixo e me fazer procrastinar por horas.",
+          "destrutiva": "A busca por prazer imediato nas telas destruiu minha capacidade de foco e minha força de vontade para tarefas difíceis."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Como você lida com a autocrítica ao ver a 'vida perfeita' dos outros online?",
+        "opcoes": {
+          "construtiva": "Lembro a mim mesmo(a) que aquilo é um recorte e foco em celebrar meu próprio progresso, por menor que seja.",
+          "neutra": "Fico um pouco desanimado(a), mas tento não deixar que isso me paralise.",
+          "destrutiva": "A comparação me esmaga e me faz desistir dos meus próprios projetos, pois sinto que nunca chegarei 'lá'."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Você usa seu tempo e sua voz online para encorajar pessoas e compartilhar conhecimento útil?",
+        "opcoes": {
+          "construtiva": "Sim, faço questão de compartilhar conteúdo que edifica, apoiar o trabalho de amigos e deixar comentários positivos.",
+          "neutra": "Sou mais um observador; consumo muito mais do que contribuo.",
+          "destrutiva": "Uso as redes para reclamar, criticar ou entrar em discussões inúteis que só geram energia negativa."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Seus hábitos digitais te inspiram a servir e ajudar no mundo real?",
+        "opcoes": {
+          "construtiva": "Sim, sigo causas e projetos online que me mobilizam a participar de ações voluntárias na minha comunidade.",
+          "neutra": "Compartilho posts sobre causas sociais, mas raramente me envolvo de forma prática.",
+          "destrutiva": "O 'ativismo de sofá' me dá a sensação de que já fiz minha parte, me isentando de ações no mundo real."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Você se sente mais generoso(a) ou mais egoísta depois de passar muito tempo nas redes sociais?",
+        "opcoes": {
+          "construtiva": "Sinto-me inspirado(a) a compartilhar e conectar, buscando formas de usar minha influência para o bem.",
+          "neutra": "Não sinto grande diferença, apenas que perdi um bom tempo.",
+          "destrutiva": "Sinto-me mais focado(a) no meu próprio umbigo, nas minhas carências e nos meus desejos de consumo."
+        }
+      }
+    ]
+  },
+  "produtividade": {
+    "area_nome": "Produtividade, Disciplina & Rotina",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Sua rotina diária te traz uma sensação de controle e paz ou de caos e ansiedade?",
+        "opcoes": {
+          "construtiva": "Tenho uma rotina clara e flexível que me dá segurança para executar o que é importante.",
+          "neutra": "Tento seguir um plano, mas os imprevistos e as distrações me tiram do eixo com frequência.",
+          "destrutiva": "Vivo apagando incêndios; minha rotina é reativa e me sinto constantemente atrasado(a) e ansioso(a)."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Como você lida com a tarefa mais difícil ou importante do seu dia?",
+        "opcoes": {
+          "construtiva": "Eu a executo como prioridade, geralmente no início do dia, para garantir que seja feita.",
+          "neutra": "Deixo para quando me sinto mais 'inspirado(a)', o que às vezes significa adiar para o fim do dia.",
+          "destrutiva": "Procrastino até o último minuto, e essa pendência gera uma ansiedade que me acompanha o dia todo."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Seus compromissos e prazos estão organizados de forma visível (agenda, app) ou ficam apenas na sua cabeça?",
+        "opcoes": {
+          "construtiva": "Tudo é capturado em um sistema confiável, o que libera minha mente para focar em executar.",
+          "neutra": "Anoto as coisas mais importantes, mas muita coisa ainda se perde na memória.",
+          "destrutiva": "Confio na minha memória para tudo, o que me leva a esquecer compromissos e viver sob estresse."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Sua rotina tem espaço para descanso e lazer ou é uma lista de tarefas sem fim?",
+        "opcoes": {
+          "construtiva": "O descanso e o lazer são partes planejadas e essenciais da minha rotina para recarregar as energias.",
+          "neutra": "Descanso quando estou exausto(a), não como uma prática planejada.",
+          "destrutiva": "Sinto culpa ao descansar; se não estou sendo produtivo(a), estou perdendo tempo."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Quando você se sente desmotivado(a) ou entediado(a) com suas tarefas, o que você faz?",
+        "opcoes": {
+          "construtiva": "Mudo de ambiente, faço uma pausa ativa (caminhada) ou alterno para uma tarefa diferente que me dê mais energia.",
+          "neutra": "Forço a barra para continuar, mesmo sem render, ou cedo à primeira distração que aparece.",
+          "destrutiva": "Abro as redes sociais e entro em um buraco de procrastinação que pode durar horas."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Você experimenta novas técnicas de produtividade ou se apega a um único método, mesmo que não funcione mais?",
+        "opcoes": {
+          "construtiva": "Estou sempre aberto(a) a testar e adaptar novos métodos para ver o que funciona melhor para minha fase atual.",
+          "neutra": "Ouço falar de novas técnicas, mas tenho preguiça de implementá-las.",
+          "destrutiva": "Acredito que não tenho 'jeito' para ser organizado(a) e desisto de tentar novos sistemas."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que sua disciplina e produtividade estão a serviço de um propósito maior?",
+        "opcoes": {
+          "construtiva": "Sim, cada tarefa cumprida é um passo em direção aos meus grandes objetivos de vida.",
+          "neutra": "Sou produtivo(a) para 'dar conta do recado', mas não conecto isso a um propósito maior.",
+          "destrutiva": "Sinto-me como um hamster na rodinha, ocupado(a) o dia todo com tarefas que parecem não ter sentido."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Completar uma tarefa difícil te traz um sentimento de orgulho e capacidade?",
+        "opcoes": {
+          "construtiva": "Sim, sinto uma profunda satisfação por ter vencido a mim mesmo(a) e cumprido minha palavra.",
+          "neutra": "Sinto mais alívio por ter me livrado da pendência do que orgulho pela execução.",
+          "destrutiva": "Meu foco vai imediatamente para a próxima tarefa ou para o que não fiz, sem celebrar a vitória."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Você é visto(a) pelos outros como alguém disciplinado(a) e confiável?",
+        "opcoes": {
+          "construtiva": "Sim, as pessoas sabem que podem contar comigo porque eu cumpro o que prometo.",
+          "neutra": "Sou conhecido(a) como alguém que tenta, mas que às vezes 'some' ou atrasa as entregas.",
+          "destrutiva": "Tenho fama de ser 'enrolado(a)', desorganizado(a) ou alguém que desiste fácil dos projetos."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Sua busca por produtividade te aproxima ou te afasta das pessoas que você ama?",
+        "opcoes": {
+          "construtiva": "Ser produtivo(a) me libera tempo e energia de qualidade para estar 100% presente com minha família e amigos.",
+          "neutra": "Estou tão focado(a) em ser produtivo(a) que às vezes negligencio meus relacionamentos.",
+          "destrutiva": "Minha 'produtividade' é uma fuga para não ter que lidar com os problemas dos meus relacionamentos."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Você compartilha suas metas e dificuldades de disciplina com alguém para ter apoio?",
+        "opcoes": {
+          "construtiva": "Sim, tenho um 'parceiro de responsabilidade' (accountability) com quem compartilho meus avanços e falhas.",
+          "neutra": "Guardo minhas metas para mim, pois tenho medo de falhar publicamente.",
+          "destrutiva": "Reclamo da minha falta de disciplina para os outros, mas não peço ajuda prática."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Você tem disciplina para se desconectar do trabalho e das telas para se conectar com as pessoas ao seu redor?",
+        "opcoes": {
+          "construtiva": "Sim, tenho horários e rituais claros para me desconectar e dar atenção total a quem importa.",
+          "neutra": "Tento me desconectar, mas o celular e as notificações me puxam de volta o tempo todo.",
+          "destrutiva": "Levo o trabalho e as telas para a mesa de jantar, para a cama e para os momentos em família."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Você analisa suas falhas de disciplina para aprender e ajustar sua rotina?",
+        "opcoes": {
+          "construtiva": "Sim, cada dia de procrastinação é uma aula sobre meus gatilhos e sobre como posso fazer melhor amanhã.",
+          "neutra": "Fico frustrado(a) quando falho, mas no dia seguinte tento começar de novo do mesmo jeito.",
+          "destrutiva": "Uma única falha me faz sentir um fracasso total e me leva a abandonar a meta por completo ('já que eu errei, agora chuto o balde')."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Seus hábitos e sua rotina estão te tornando uma pessoa mais forte, capaz e resiliente?",
+        "opcoes": {
+          "construtiva": "Claramente sim; sinto que minha disciplina em uma área transborda e me fortalece em todas as outras.",
+          "neutra": "Sinto que estou apenas 'mantendo o prato girando', sem um progresso real.",
+          "destrutiva": "Sinto que meus maus hábitos estão me enfraquecendo e me tornando menos capaz a cada dia."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você busca aprender sobre como seu cérebro funciona para criar sistemas de produtividade que funcionem para você?",
+        "opcoes": {
+          "construtiva": "Sim, estudo sobre foco, hábitos e neurociência para criar um sistema personalizado e inteligente.",
+          "neutra": "Tento copiar o método de produtividade de outras pessoas, mesmo que não se encaixe na minha realidade.",
+          "destrutiva": "Acredito que disciplina é apenas 'força de vontade' e me culpo por não ter o suficiente."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Sua disciplina te permite ter mais tempo e energia para servir e ajudar outras pessoas?",
+        "opcoes": {
+          "construtiva": "Sim, ser dono(a) do meu tempo me permite ser mais generoso(a) com ele, servindo minha família e comunidade.",
+          "neutra": "Estou tão ocupado(a) tentando ser produtivo(a) para mim que não sobra tempo para os outros.",
+          "destrutiva": "Minha desorganização acaba sobrecarregando outras pessoas, que precisam 'apagar os incêndios' que eu crio."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você compartilha suas estratégias de disciplina e produtividade para ajudar amigos ou colegas?",
+        "opcoes": {
+          "construtiva": "Sim, sinto prazer em compartilhar o que funciona para mim e ajudar os outros a se organizarem.",
+          "neutra": "Guardo para mim, pois acho que cada um tem seu próprio jeito.",
+          "destrutiva": "Uso minha 'produtividade' para me sentir superior ou para julgar a desorganização dos outros."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Você entende que ser uma pessoa disciplinada é um ato de amor para com as pessoas que dependem de você?",
+        "opcoes": {
+          "construtiva": "Com certeza. Minha disciplina é a base da segurança e da paz que posso oferecer à minha família.",
+          "neutra": "Vejo a disciplina como algo puramente pessoal, para atingir meus próprios objetivos.",
+          "destrutiva": "Acredito que as pessoas deveriam me aceitar como sou, com minha desorganização e tudo."
+        }
+      }
+    ]
+  },
+  "autoestima": {
+    "area_nome": "Autoestima, Identidade & Significado Pessoal",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Sua sensação de valor pessoal é estável ou ela desmorona com uma crítica ou fracasso?",
+        "opcoes": {
+          "construtiva": "Meu valor é estável; sei quem sou independentemente das circunstâncias externas ou da opinião alheia.",
+          "neutra": "Ela oscila; um elogio me levanta, mas uma crítica me deixa inseguro(a) por um bom tempo.",
+          "destrutiva": "É totalmente instável; minha autoestima vive em uma montanha-russa controlada pelo que os outros pensam."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Quando você olha no espelho, qual é o diálogo interno mais comum?",
+        "opcoes": {
+          "construtiva": "Vejo uma pessoa em construção, com qualidades e defeitos, e sinto gratidão pela minha jornada.",
+          "neutra": "Foco nos defeitos e no que preciso 'consertar', mas tento não me julgar tanto.",
+          "destrutiva": "A voz da autocrítica é implacável, apontando cada falha e imperfeição."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Você se sente seguro(a) para ser você mesmo(a) em diferentes ambientes (trabalho, família, amigos)?",
+        "opcoes": {
+          "construtiva": "Sim, consigo ser autêntico(a) e manter minha essência na maioria dos lugares.",
+          "neutra": "Eu visto 'máscaras' diferentes dependendo do ambiente para ser aceito(a).",
+          "destrutiva": "Não sei mais quem eu sou de verdade; vivo representando papéis para agradar."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Você se permite experimentar novos hobbies ou papéis, mesmo com o risco de não ser bom(a) neles?",
+        "opcoes": {
+          "construtiva": "Sim, vejo a vida como um laboratório e me divirto aprendendo coisas novas sobre mim.",
+          "neutra": "Tenho vontade, mas o medo de parecer ridículo(a) ou de falhar geralmente me paralisa.",
+          "destrutiva": "Fico preso(a) ao que já sei fazer bem para não arriscar minha imagem de 'competente'."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Sua identidade é algo que te impulsiona para novas aventuras ou uma caixa que te limita?",
+        "opcoes": {
+          "construtiva": "Minha identidade é fluida e me dá liberdade para explorar diferentes versões de mim mesmo(a).",
+          "neutra": "Sinto que preciso manter uma imagem consistente e tenho dificuldade em mudar.",
+          "destrutiva": "Definições como 'eu sou assim mesmo' me servem como desculpa para não mudar ou tentar algo novo."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Quando você se sente entediado(a) consigo mesmo(a), qual é sua atitude?",
+        "opcoes": {
+          "construtiva": "Busco um novo desafio, um livro que me expanda ou uma conversa que me traga novas perspectivas.",
+          "neutra": "Reclamo que minha vida é monótona, mas espero que algo externo aconteça para mudá-la.",
+          "destrutiva": "Busco uma fuga em validação externa (postar uma foto, flertar) para sentir uma emoção diferente."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você acredita que é uma pessoa inerentemente valiosa, ou precisa constantemente provar seu valor?",
+        "opcoes": {
+          "construtiva": "Meu valor é inato e incondicional; minhas ações são uma expressão desse valor, não uma busca por ele.",
+          "neutra": "Racionalmente sei que tenho valor, mas emocionalmente vivo em uma busca incessante por validação.",
+          "destrutiva": "Acredito que só terei valor se eu for bem-sucedido(a), rico(a), bonito(a) ou reconhecido(a)."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Como você lida com a sensação de 'não ser bom o suficiente'?",
+        "opcoes": {
+          "construtiva": "Reconheço o sentimento, mas o confronto com a verdade de quem eu sou e do meu progresso.",
+          "neutra": "Deixo esse sentimento me paralisar por um tempo, até que alguma motivação externa apareça.",
+          "destrutiva": "Acredito nessa voz e entro em um ciclo de autossabotagem para 'provar' que ela está certa."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Sua história de vida, com todas as suas dores e vitórias, te dá um senso de propósito único?",
+        "opcoes": {
+          "construtiva": "Sim, vejo como cada capítulo, bom ou ruim, me moldou para uma missão que só eu posso cumprir.",
+          "neutra": "Tento ver um sentido, mas muitas vezes me sinto apenas uma vítima das circunstâncias.",
+          "destrutiva": "Tenho vergonha do meu passado e sinto que ele me desqualifica para um futuro significativo."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Você consegue se amar e se aceitar, ou depende do amor e da aceitação dos outros para se sentir bem?",
+        "opcoes": {
+          "construtiva": "Pratico o autoamor e a autocompaixão; a aceitação dos outros é um bônus, não a fonte.",
+          "neutra": "Preciso que as pessoas mais próximas me amem para que eu consiga me sentir em paz comigo mesmo(a).",
+          "destrutiva": "Sou um 'mendigo emocional', desesperado(a) por qualquer migalha de afeto ou aprovação."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Como você se relaciona com suas próprias falhas e imperfeições?",
+        "opcoes": {
+          "construtiva": "Eu as acolho como parte da minha humanidade e uma oportunidade de crescimento.",
+          "neutra": "Eu as escondo a todo custo, com medo de que, se as pessoas as virem, elas me rejeitem.",
+          "destrutiva": "Eu me odeio por elas e me puno com autocrítica severa e isolamento."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Você se sente conectado(a) com uma identidade maior (sua fé, seus ancestrais, seus valores) que te sustenta?",
+        "opcoes": {
+          "construtiva": "Sim, sinto-me parte de algo maior que me dá força e um senso de pertencimento profundo.",
+          "neutra": "Penso sobre isso às vezes, mas no dia a dia me sinto sozinho(a) na minha jornada.",
+          "destrutiva": "Sinto-me completamente desenraizado(a), sem uma identidade ou comunidade que me ancore."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Você busca ativamente se tornar uma versão melhor de si mesmo(a) ou acredita que 'nasceu assim e vai morrer assim'?",
+        "opcoes": {
+          "construtiva": "Estou em uma jornada constante de autodesenvolvimento, buscando evoluir meu caráter e minhas habilidades.",
+          "neutra": "Gostaria de mudar, mas me sinto preso(a) aos meus padrões e não sei como sair deles.",
+          "destrutiva": "Uso a desculpa da 'personalidade forte' ou 'esse é meu jeito' para justificar minha estagnação."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Como você reage quando percebe que um comportamento seu está te prejudicando?",
+        "opcoes": {
+          "construtiva": "Assumo a responsabilidade, busco entender a raiz do comportamento e traço um plano para mudá-lo.",
+          "neutra": "Sinto-me culpado(a), prometo a mim mesmo(a) que vou mudar, mas logo repito o mesmo erro.",
+          "destrutiva": "Culpo os outros ou as circunstâncias pelo meu comportamento, me isentando da responsabilidade de mudar."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você investe em autoconhecimento (terapia, livros, cursos) para entender melhor sua própria identidade?",
+        "opcoes": {
+          "construtiva": "Sim, o autoconhecimento é uma prioridade e uma ferramenta essencial na minha vida.",
+          "neutra": "Consumo conteúdo de autoajuda, mas de forma superficial e sem aplicação prática.",
+          "destrutiva": "Acho que 'pensar demais' sobre si mesmo é bobagem e prefiro apenas 'viver a vida'."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Você sente que, ao ser a melhor versão de si mesmo(a), você naturalmente contribui para um mundo melhor?",
+        "opcoes": {
+          "construtiva": "Sim, entendo que minha principal contribuição é o exemplo e a energia que eu emano para as pessoas ao meu redor.",
+          "neutra": "Foco tanto em 'consertar' meus defeitos que não penso no impacto que gero nos outros.",
+          "destrutiva": "Meu foco é tão egocêntrico que a ideia de contribuição parece distante ou um fardo."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você usa sua história de superação para inspirar e dar esperança a outras pessoas?",
+        "opcoes": {
+          "construtiva": "Sim, compartilho minhas vulnerabilidades e vitórias para mostrar aos outros que eles também podem vencer.",
+          "neutra": "Tenho vergonha de compartilhar minhas lutas, então guardo minhas experiências só para mim.",
+          "destrutiva": "Conto minha história de um lugar de vitimismo, buscando pena em vez de gerar inspiração."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Você se sente feliz com o sucesso dos outros ou isso te faz sentir diminuído(a)?",
+        "opcoes": {
+          "construtiva": "Celebro genuinamente a vitória dos outros, pois entendo que há abundância para todos.",
+          "neutra": "Sinto uma pontada de inveja, mas tento disfarçar e parabenizar a pessoa.",
+          "destrutiva": "O sucesso alheio serve como um lembrete doloroso do meu próprio fracasso e me enche de ressentimento."
+        }
+      }
+    ]
+  },
+  "vida-social": {
+    "area_nome": "Vida Social & Amizades",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Você sente que tem amigos com quem pode contar incondicionalmente em uma crise (financeira, emocional, de saúde)?",
+        "opcoes": {
+          "construtiva": "Sim, tenho um círculo de confiança sólido que sei que estaria ao meu lado em qualquer situação.",
+          "neutra": "Tenho alguns amigos que talvez ajudassem, mas não tenho certeza se poderia contar com eles para tudo.",
+          "destrutiva": "Sinto que estou por conta própria; minhas 'amizades' são superficiais e desapareceriam no primeiro problema."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Suas amizades são um ambiente seguro para você ser vulnerável ou você precisa manter uma 'armadura'?",
+        "opcoes": {
+          "construtiva": "Sinto-me totalmente à vontade para compartilhar minhas fraquezas e medos, pois sei que serei acolhido(a).",
+          "neutra": "Compartilho apenas o superficial; tenho medo de ser julgado(a) se mostrar minhas verdadeiras lutas.",
+          "destrutiva": "Minhas vulnerabilidades já foram usadas contra mim, então aprendi a nunca baixar a guarda."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Seus amigos respeitam seus limites (de tempo, de dinheiro, emocionais)?",
+        "opcoes": {
+          "construtiva": "Sim, eles entendem e respeitam quando eu digo 'não', sem pressão ou chantagem emocional.",
+          "neutra": "Às vezes eles insistem um pouco, e eu acabo cedendo para não criar um clima ruim.",
+          "destrutiva": "Meus limites são constantemente desrespeitados; sinto-me pressionado(a) a fazer coisas que não quero para ser aceito(a)."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Suas amizades te apresentam a novas ideias, hobbies e experiências, ou vocês fazem sempre as mesmas coisas?",
+        "opcoes": {
+          "construtiva": "Sim, meus amigos me desafiam e me apresentam a novos mundos, o que torna a vida mais rica.",
+          "neutra": "Nossos encontros são quase sempre nos mesmos lugares, falando dos mesmos assuntos.",
+          "destrutiva": "Meu círculo de amizades me puxa para a mesmice e critica qualquer tentativa minha de fazer algo diferente."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Você busca ativamente conhecer novas pessoas ou se sente preso(a) ao mesmo círculo social de sempre?",
+        "opcoes": {
+          "construtiva": "Estou sempre aberto(a) a novas conexões em diferentes ambientes (trabalho, igreja, hobbies).",
+          "neutra": "Gostaria de conhecer mais gente, mas tenho preguiça ou não sei como puxar assunto.",
+          "destrutiva": "Fechei-me no meu grupo e tenho desconfiança ou desinteresse em conhecer pessoas novas."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Seus encontros sociais são energizantes e divertidos ou se tornaram uma obrigação monótona?",
+        "opcoes": {
+          "construtiva": "Saio dos encontros sentindo-me mais leve, feliz e com a energia renovada.",
+          "neutra": "Depende do dia; às vezes é bom, outras vezes parece apenas mais um compromisso a cumprir.",
+          "destrutiva": "Sinto um alívio quando o encontro acaba; é socialmente desgastante e prefiro ficar em casa."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que seu papel no seu grupo de amigos é importante e valorizado?",
+        "opcoes": {
+          "construtiva": "Sim, sinto que minha presença, meu conselho e meu jeito de ser são valorizados pelo grupo.",
+          "neutra": "Sinto que sou apenas 'mais um' no grupo; se eu não for, não faz muita diferença.",
+          "destrutiva": "Sinto que preciso me esforçar muito para ser notado(a) ou que sou frequentemente ignorado(a)."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Suas amizades te fazem sentir orgulho de quem você é?",
+        "opcoes": {
+          "construtiva": "Sim, meus amigos celebram minhas qualidades e me fazem sentir bem com minha identidade.",
+          "neutra": "Eles são indiferentes; não me sinto nem mais nem menos orgulhoso(a) por causa deles.",
+          "destrutiva": "Sinto que preciso esconder partes de quem eu sou ou que sou motivo de piada no grupo."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Você é procurado(a) por seus amigos para conselhos ou por sua opinião em assuntos importantes?",
+        "opcoes": {
+          "construtiva": "Sim, sou visto(a) como uma referência ou um ponto de equilíbrio e sabedoria no grupo.",
+          "neutra": "Apenas para assuntos específicos nos quais sou especialista.",
+          "destrutiva": "Nunca sou consultado(a); sinto que minha opinião não tem peso ou relevância."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Suas amizades são baseadas em conversas profundas e apoio mútuo ou em interesses superficiais (festa, fofoca)?",
+        "opcoes": {
+          "construtiva": "Temos conexões de alma, onde a vulnerabilidade e o apoio são a base de tudo.",
+          "neutra": "Nossas conversas são divertidas, mas raramente passam da superfície.",
+          "destrutiva": "Nossos laços são mantidos por fofocas, reclamações ou pela conveniência do momento."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Você se sente genuinamente feliz com as conquistas dos seus amigos?",
+        "opcoes": {
+          "construtiva": "Sim, a vitória deles é a minha vitória, e eu celebro com alegria sincera.",
+          "neutra": "Parabenizo, mas lá no fundo sinto uma ponta de inveja ou comparação.",
+          "destrutiva": "O sucesso deles me incomoda e me faz sentir que estou ficando para trás."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Você investe tempo e energia para manter suas amizades importantes (ligar, marcar um café, visitar)?",
+        "opcoes": {
+          "construtiva": "Sim, sou proativo(a) em nutrir os relacionamentos que mais valorizo.",
+          "neutra": "Espero que eles me procurem; tenho dificuldade em tomar a iniciativa.",
+          "destrutiva": "Deixo as amizades morrerem por 'falta de tempo' ou por achar que não precisam de manutenção."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Suas amizades te inspiram a ser uma pessoa melhor, ou te puxam para hábitos e mentalidades negativas?",
+        "opcoes": {
+          "construtiva": "Meus amigos são uma grande inspiração; eles me desafiam a crescer em todas as áreas da vida.",
+          "neutra": "Minhas amizades não têm grande influência no meu crescimento; cada um vive sua vida.",
+          "destrutiva": "Meus amigos me influenciam a procrastinar, reclamar, gastar sem controle ou a ter hábitos ruins."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Vocês conseguem ter conversas honestas sobre os erros um do outro, visando o crescimento mútuo?",
+        "opcoes": {
+          "construtiva": "Sim, temos a liberdade de nos confrontar em amor, sabendo que é para o bem um do outro.",
+          "neutra": "Evitamos tocar em assuntos delicados para não criar conflito.",
+          "destrutiva": "A 'honestidade' no nosso grupo é usada como arma para criticar e diminuir os outros."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você aprende coisas novas e expande sua visão de mundo através das suas amizades?",
+        "opcoes": {
+          "construtiva": "Constantemente. Meus amigos vêm de áreas e têm conhecimentos que enriquecem minha perspectiva.",
+          "neutra": "Aprendo uma coisa ou outra, mas nada muito transformador.",
+          "destrutiva": "Sinto que minhas conversas me deixam mais limitado(a) e preso(a) em uma bolha."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Você é uma fonte de encorajamento e apoio para seus amigos em seus projetos e sonhos?",
+        "opcoes": {
+          "construtiva": "Sim, sou o maior fã dos meus amigos e os ajudo ativamente a alcançarem seus objetivos.",
+          "neutra": "Desejo o bem, mas não me envolvo ativamente para ajudar.",
+          "destrutiva": "Sinto inveja ou sou a primeira pessoa a apontar os riscos e as chances de dar errado."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você se sente feliz em servir seus amigos (com seu tempo, conhecimento, recursos) sem esperar nada em troca?",
+        "opcoes": {
+          "construtiva": "Sinto uma alegria genuína em servir e estar disponível para eles.",
+          "neutra": "Ajudo, mas fico com um sentimento de que agora eles 'me devem uma'.",
+          "destrutiva": "Só ajudo se houver um benefício claro para mim ou se for para manter as aparências."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Juntos, vocês como amigos, contribuem para algo maior que o próprio grupo (uma causa social, um projeto comunitário)?",
+        "opcoes": {
+          "construtiva": "Sim, usamos nossa união para gerar um impacto positivo na nossa comunidade.",
+          "neutra": "Falamos sobre fazer algo, mas nunca sai do papel.",
+          "destrutiva": "Nosso grupo é fechado e focado apenas em nosso próprio entretenimento e interesses."
+        }
+      }
+    ]
+  },
+  "projetos-sonhos": {
+    "area_nome": "Projetos Pessoais & Sonhos",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Seu sonho mais importante está escrito em um plano com passos claros ou é apenas uma ideia vaga na sua mente?",
+        "opcoes": {
+          "construtiva": "Sim, tenho um plano detalhado com metas de curto, médio e longo prazo.",
+          "neutra": "Tenho uma ideia geral do que preciso fazer, mas não está organizada em um plano.",
+          "destrutiva": "É apenas um sonho distante; não tenho ideia de por onde começar e isso me gera ansiedade."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "O medo de fracassar ou de ser julgado te impede de dar o primeiro passo em direção ao seu sonho?",
+        "opcoes": {
+          "construtiva": "Eu encaro o medo como parte do processo e ajo apesar dele, focando no aprendizado.",
+          "neutra": "Fico paralisado(a) por um tempo, esperando as 'condições perfeitas' para começar.",
+          "destrutiva": "O medo é tão grande que eu nem tento, pois prefiro a segurança de não falhar."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Você trabalha nos seus projetos pessoais com consistência ou apenas quando tem um pico de motivação?",
+        "opcoes": {
+          "construtiva": "Tenho uma rotina disciplinada e trabalho no meu projeto mesmo nos dias sem inspiração.",
+          "neutra": "Avanço em 'sprints' de alta energia, mas depois passo longos períodos sem fazer nada.",
+          "destrutiva": "Sou refém da motivação; se ela não aparece, meu sonho fica na gaveta."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Trabalhar no seu sonho te traz uma sensação de desafio e entusiasmo ou já se tornou uma obrigação chata?",
+        "opcoes": {
+          "construtiva": "É uma aventura que me energiza; cada novo desafio é um estímulo para continuar.",
+          "neutra": "Tem seus momentos de entusiasmo, mas muitas vezes parece mais um trabalho pesado.",
+          "destrutiva": "O sonho perdeu o brilho e se tornou um fardo, uma fonte de frustração."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Você se permite testar novas abordagens e mudar de rota no seu projeto, ou se apega rigidamente ao plano original?",
+        "opcoes": {
+          "construtiva": "Sou flexível e vejo os desvios como oportunidades para descobrir caminhos melhores.",
+          "neutra": "Tenho muita dificuldade em mudar o plano, mesmo quando vejo que não está funcionando.",
+          "destrutiva": "Qualquer necessidade de mudança me desanima e me faz pensar em desistir."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Quando você se sente estagnado(a) em um projeto, onde busca inspiração?",
+        "opcoes": {
+          "construtiva": "Em fontes que expandem minha mente: livros, mentores, viagens, arte ou conversas com pessoas diferentes.",
+          "neutra": "Espero a inspiração 'bater', consumindo conteúdo passivamente nas redes sociais.",
+          "destrutiva": "Fujo para distrações que não têm nada a ver com meu projeto, como séries, jogos ou comida."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que seus projetos pessoais são uma verdadeira expressão de quem você é e do que acredita?",
+        "opcoes": {
+          "construtiva": "Totalmente. Meus projetos são a materialização da minha identidade e dos meus valores.",
+          "neutra": "Em parte, mas também sinto que estou seguindo um caminho que esperam de mim.",
+          "destrutiva": "Não. Sinto que estou perseguindo um sonho que não é meu, apenas para ter status ou aprovação."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Você celebra suas pequenas vitórias ao longo da jornada ou só foca no resultado final?",
+        "opcoes": {
+          "construtiva": "Celebro cada passo, pois entendo que a jornada é tão importante quanto o destino.",
+          "neutra": "Penso 'legal, mais um passo', mas meu foco já está na próxima montanha a escalar.",
+          "destrutiva": "Nada parece o suficiente; só ficarei satisfeito(a) quando o sonho estiver 100% realizado."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Se seu projeto falhasse, você ainda sentiria orgulho da pessoa que se tornou ao tentar?",
+        "opcoes": {
+          "construtiva": "Sim, pois o crescimento e a coragem da jornada já valeram a pena.",
+          "neutra": "Ficaria muito frustrado(a) com o fracasso, mas talvez reconhecesse algum aprendizado.",
+          "destrutiva": "Me sentiria um completo fracasso, pois meu valor está atrelado ao sucesso do projeto."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Você compartilha seus sonhos e projetos com pessoas que te apoiam e te impulsionam?",
+        "opcoes": {
+          "construtiva": "Sim, tenho um círculo de apoiadores que celebram comigo e me levantam quando eu caio.",
+          "neutra": "Guardo meus sonhos para mim, com medo de que as pessoas me achem 'sonhador(a) demais' ou me desencorajem.",
+          "destrutiva": "Quando compartilho meus sonhos, geralmente recebo críticas, piadas ou um 'balde de água fria'."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Seus projetos pessoais te conectam com outras pessoas ou te levam ao isolamento?",
+        "opcoes": {
+          "construtiva": "Meus projetos me conectam a uma comunidade de pessoas com interesses e valores parecidos.",
+          "neutra": "Trabalho neles de forma muito solitária, sem interagir ou colaborar com ninguém.",
+          "destrutiva": "Uso meus projetos como uma desculpa para me isolar e evitar a convivência social."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "Você busca parcerias ou colaborações para seus projetos, ou tenta fazer tudo sozinho(a)?",
+        "opcoes": {
+          "construtiva": "Estou sempre aberto(a) a parcerias que possam agregar e acelerar o projeto.",
+          "neutra": "Penso em buscar ajuda, mas tenho dificuldade em delegar ou confiar nos outros.",
+          "destrutiva": "Tenho a mentalidade de que 'se você quer algo bem feito, faça você mesmo'."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Você vê seus projetos como um campo de treinamento para se tornar uma pessoa mais capaz e resiliente?",
+        "opcoes": {
+          "construtiva": "Com certeza. Cada desafio no projeto é uma oportunidade para desenvolver uma nova habilidade ou fortalecer meu caráter.",
+          "neutra": "Foco apenas em 'terminar' o projeto, sem refletir muito sobre o que estou aprendendo no processo.",
+          "destrutiva": "Os desafios me frustram e me fazem sentir incompetente, em vez de me fortalecerem."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Quando você comete um erro em um projeto, qual é sua atitude?",
+        "opcoes": {
+          "construtiva": "Analiso o erro como um dado, aprendo a lição, ajusto a rota e sigo em frente rapidamente.",
+          "neutra": "Fico remoendo o erro por um tempo, me sentindo culpado(a) antes de conseguir continuar.",
+          "destrutiva": "Uso o erro como prova de que não sou capaz e o transformo em uma desculpa para desistir."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você está disposto(a) a ser um 'iniciante' novamente para aprender o que é necessário para seu sonho?",
+        "opcoes": {
+          "construtiva": "Sim, tenho a humildade de sentar na cadeira de aprendiz sempre que for preciso.",
+          "neutra": "Prefiro me ater a projetos onde eu já tenho o conhecimento necessário.",
+          "destrutiva": "Meu orgulho me impede de pedir ajuda ou de admitir que não sei fazer algo."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "Seu sonho ou projeto pessoal, uma vez realizado, irá beneficiar outras pessoas além de você?",
+        "opcoes": {
+          "construtiva": "Sim, o principal motor do meu sonho é o impacto positivo que ele irá gerar na vida de outras pessoas.",
+          "neutra": "O foco principal sou eu, mas talvez outras pessoas se beneficiem indiretamente.",
+          "destrutiva": "Meu sonho é puramente para minha própria satisfação, status ou ganho financeiro."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Durante a jornada, você compartilha seus aprendizados para ajudar outras pessoas que estão no mesmo caminho?",
+        "opcoes": {
+          "construtiva": "Sim, faço questão de compartilhar o que aprendo para encurtar o caminho de outros sonhadores.",
+          "neutra": "Penso em compartilhar, mas acho que ainda não tenho 'resultados' suficientes para ensinar algo.",
+          "destrutiva": "Guardo meus segredos e estratégias para mim, pois vejo os outros como concorrentes."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "A ideia de que seu projeto pode inspirar esperança em outras pessoas te dá mais força para continuar?",
+        "opcoes": {
+          "construtiva": "Sim, essa é uma das minhas maiores fontes de combustível nos dias difíceis.",
+          "neutra": "Nunca pensei sobre isso; meu foco é apenas na execução da tarefa.",
+          "destrutiva": "A responsabilidade de inspirar outros me assusta e adiciona uma pressão que eu não quero."
+        }
+      }
+    ]
+  },
+  "contribuicao": {
+    "area_nome": "Contribuição, Impacto & Serviço ao Próximo",
+    "perguntas": [
+      {
+        "id": "P1",
+        "necessidade": "Segurança",
+        "pergunta": "Sua prática de servir ou contribuir é consistente e planejada, ou acontece apenas quando você se sente seguro e com tudo 'em ordem' na sua vida?",
+        "opcoes": {
+          "construtiva": "A contribuição é um pilar fixo na minha rotina, independentemente das circunstâncias.",
+          "neutra": "Eu ajudo quando me sinto bem e com tempo/dinheiro sobrando.",
+          "destrutiva": "Acredito que preciso resolver todos os meus problemas primeiro; ajudar os outros agora me traria insegurança."
+        }
+      },
+      {
+        "id": "P2",
+        "necessidade": "Segurança",
+        "pergunta": "Você tem clareza de como e onde pode servir com segurança, usando seus dons sem se expor a riscos desnecessários?",
+        "opcoes": {
+          "construtiva": "Sim, conheço meus limites e sirvo em ambientes seguros que protegem minha integridade.",
+          "neutra": "Tenho vontade de ajudar, mas o medo de me envolver com problemas complexos me paralisa.",
+          "destrutiva": "Ajudo por impulso, sem avaliar os riscos, o que já me colocou em situações desconfortáveis ou perigosas."
+        }
+      },
+      {
+        "id": "P3",
+        "necessidade": "Segurança",
+        "pergunta": "Servir aos outros te traz uma sensação de paz por estar cumprindo um dever, ou gera ansiedade por medo de não fazer o suficiente?",
+        "opcoes": {
+          "construtiva": "Sinto uma profunda paz e certeza de que estou no lugar certo, fazendo a coisa certa.",
+          "neutra": "Sinto uma mistura de satisfação com a ansiedade de que eu poderia estar fazendo mais.",
+          "destrutiva": "Sinto uma pressão constante e uma culpa por não conseguir ajudar a todos como eu gostaria."
+        }
+      },
+      {
+        "id": "P4",
+        "necessidade": "Variedade",
+        "pergunta": "Você busca formas criativas e diferentes de contribuir, ou se limita sempre ao mesmo tipo de ajuda?",
+        "opcoes": {
+          "construtiva": "Estou sempre buscando novas causas, projetos e formas inovadoras de usar meus talentos para servir.",
+          "neutra": "Prefiro contribuir sempre da mesma forma (ex: doação em dinheiro), pois é mais prático.",
+          "destrutiva": "A ideia de ter que encontrar novas formas de ajudar me cansa; se não for do jeito de sempre, prefiro não fazer."
+        }
+      },
+      {
+        "id": "P5",
+        "necessidade": "Variedade",
+        "pergunta": "Envolver-se em uma nova causa ou projeto social te traz uma sensação de aventura e entusiasmo?",
+        "opcoes": {
+          "construtiva": "Sim, a emoção de um novo desafio e o impacto que posso gerar são combustíveis para mim.",
+          "neutra": "Acho interessante, mas a burocracia e o esforço inicial para começar algo novo me desanimam.",
+          "destrutiva": "Prefiro a estabilidade da minha vida e vejo o envolvimento em novas causas como uma complicação."
+        }
+      },
+      {
+        "id": "P6",
+        "necessidade": "Variedade",
+        "pergunta": "Sua forma de contribuir envolve conhecer pessoas e realidades diferentes da sua?",
+        "opcoes": {
+          "construtiva": "Sim, o serviço é uma ponte que me conecta com histórias e mundos que me enriquecem imensamente.",
+          "neutra": "Ajudo à distância, sem muito contato com a realidade de quem estou ajudando.",
+          "destrutiva": "Prefiro ajudar apenas meu círculo mais próximo, pois me sinto desconfortável com realidades muito diferentes."
+        }
+      },
+      {
+        "id": "P7",
+        "necessidade": "Significado",
+        "pergunta": "Você sente que sua vida tem um impacto real e significativo no mundo, por menor que seja?",
+        "opcoes": {
+          "construtiva": "Sim, vejo claramente como minhas ações, mesmo as pequenas, criam uma onda de bem.",
+          "neutra": "Espero que sim, mas tenho dificuldade em enxergar o impacto real do que eu faço.",
+          "destrutiva": "Sinto que minha existência é irrelevante e que nada do que eu faço realmente importa."
+        }
+      },
+      {
+        "id": "P8",
+        "necessidade": "Significado",
+        "pergunta": "Você contribui para se sentir importante e ser reconhecido, ou por um desejo genuíno de servir?",
+        "opcoes": {
+          "construtiva": "A alegria de servir é a recompensa em si; o reconhecimento é apenas uma consequência, não o objetivo.",
+          "neutra": "Gosto de ajudar, mas admito que o reconhecimento me motiva a continuar.",
+          "destrutiva": "Minha principal motivação é ser visto(a) como alguém 'bom' ou 'generoso'; preciso dos aplausos."
+        }
+      },
+      {
+        "id": "P9",
+        "necessidade": "Significado",
+        "pergunta": "Ter uma 'missão de vida' ou um 'chamado' para servir é algo que dá sentido à sua existência?",
+        "opcoes": {
+          "construtiva": "Totalmente. Minha missão é a espinha dorsal da minha identidade e a fonte do meu maior significado.",
+          "neutra": "Acho uma ideia bonita, mas muito abstrata para o meu dia a dia.",
+          "destrutiva": "Acho essa ideia de 'missão' uma pressão desnecessária; meu foco é cuidar da minha própria vida."
+        }
+      },
+      {
+        "id": "P10",
+        "necessidade": "Conexão",
+        "pergunta": "Servir ao próximo te faz sentir mais conectado com a humanidade e com Deus (ou o universo)?",
+        "opcoes": {
+          "construtiva": "Sim, é na contribuição que sinto a mais profunda conexão com o todo e com o sagrado.",
+          "neutra": "Sinto-me bem por ajudar, mas não faço uma conexão espiritual profunda com o ato.",
+          "destrutiva": "Servir me faz sentir mais distante, pois ressalta o quão diferentes e problemáticas as pessoas são."
+        }
+      },
+      {
+        "id": "P11",
+        "necessidade": "Conexão",
+        "pergunta": "Você se envolve em projetos de contribuição junto com outras pessoas (família, amigos, comunidade)?",
+        "opcoes": {
+          "construtiva": "Sim, adoro a sinergia e o fortalecimento de laços que vêm de servir em equipe.",
+          "neutra": "Prefiro contribuir sozinho(a), pois acho mais fácil e evito a desorganização de grupos.",
+          "destrutiva": "Não me envolvo em projetos, pois geralmente eles são cheios de 'panelinhas' e conflitos internos."
+        }
+      },
+      {
+        "id": "P12",
+        "necessidade": "Conexão",
+        "pergunta": "O ato de ajudar te aproxima das pessoas que você serve, criando laços de empatia?",
+        "opcoes": {
+          "construtiva": "Sim, eu me vejo no outro e o outro em mim; a empatia é a essência da minha contribuição.",
+          "neutra": "Ajudo de forma prática e objetiva, mas mantenho uma distância emocional segura.",
+          "destrutiva": "Ajudo com um sentimento de superioridade ou pena, o que cria mais separação do que conexão."
+        }
+      },
+      {
+        "id": "P13",
+        "necessidade": "Crescimento",
+        "pergunta": "Você sente que, ao servir os outros, você é a pessoa que mais cresce e aprende?",
+        "opcoes": {
+          "construtiva": "Com certeza. A contribuição é minha maior escola de humildade, paciência e sabedoria.",
+          "neutra": "Aprendo algumas coisas, mas vejo o serviço mais como uma doação do que como um aprendizado.",
+          "destrutiva": "Sinto que servir me desgasta e consome meu tempo, sem me trazer nenhum crescimento pessoal."
+        }
+      },
+      {
+        "id": "P14",
+        "necessidade": "Crescimento",
+        "pergunta": "Os desafios que você encontra ao tentar ajudar os outros te forçam a desenvolver novas habilidades (liderança, comunicação, etc.)?",
+        "opcoes": {
+          "construtiva": "Sim, cada problema é um convite para eu me tornar um líder e um ser humano melhor.",
+          "neutra": "Quando o desafio é muito grande, eu recuo e deixo para alguém mais 'capacitado'.",
+          "destrutiva": "Os desafios me frustram e me fazem questionar se vale a pena continuar ajudando."
+        }
+      },
+      {
+        "id": "P15",
+        "necessidade": "Crescimento",
+        "pergunta": "Você busca feedback para entender se sua forma de ajudar é realmente eficaz e respeitosa?",
+        "opcoes": {
+          "construtiva": "Sim, estou sempre perguntando e ouvindo para garantir que minha ajuda seja empoderadora, e não assistencialista.",
+          "neutra": "Acredito que 'de boas intenções o inferno está cheio', mas não sei como medir o impacto real da minha ajuda.",
+          "destrutiva": "Minha intenção é boa, e isso é o que importa. Não preciso que me digam como ajudar."
+        }
+      },
+      {
+        "id": "P16",
+        "necessidade": "Contribuição",
+        "pergunta": "A contribuição é o centro da sua vida ou apenas uma atividade periférica que você faz quando sobra tempo?",
+        "opcoes": {
+          "construtiva": "É o centro. Organizo as outras áreas da minha vida para potencializar minha capacidade de servir.",
+          "neutra": "É uma área importante, como um 'departamento' da minha vida, mas não o centro dela.",
+          "destrutiva": "É a última das minhas prioridades; primeiro preciso resolver tudo que é meu."
+        }
+      },
+      {
+        "id": "P17",
+        "necessidade": "Contribuição",
+        "pergunta": "Você sente mais alegria em dar ou em receber?",
+        "opcoes": {
+          "construtiva": "A alegria de dar é incomparavelmente maior e mais duradoura.",
+          "neutra": "Gosto dos dois na mesma medida; o importante é o equilíbrio.",
+          "destrutiva": "Sinceramente, a alegria de receber um presente ou benefício é muito mais intensa para mim."
+        }
+      },
+      {
+        "id": "P18",
+        "necessidade": "Contribuição",
+        "pergunta": "Você se vê como um canal para que recursos (dinheiro, tempo, talento) fluam através de você para abençoar outros?",
+        "opcoes": {
+          "construtiva": "Sim, entendo que nada é realmente meu; sou apenas um administrador a serviço de um propósito maior.",
+          "neutra": "Acredito em ajudar, mas também em acumular para garantir o meu futuro e o da minha família.",
+          "destrutiva": "Meu foco principal é acumular recursos para mim; o que sobrar, talvez eu compartilhe."
+        }
+      }
+    ]
+  }
+}

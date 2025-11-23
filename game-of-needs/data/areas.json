@@ -1,0 +1,36 @@
+{
+  "areas": [
+    {
+      "code": "proposito-identidade",
+      "name": "Propósito & Identidade Pessoal",
+      "color": "#6C5CE7",
+      "icon": "🌟",
+      "description": "Explora motivações profundas, autoestima e o sentido singular que orienta cada decisão.",
+      "phrase": "Viva alinhado com quem você é."
+    },
+    {
+      "code": "relacionamentos-familia",
+      "name": "Relacionamentos & Família",
+      "color": "#FF6B6B",
+      "icon": "🤝",
+      "description": "Cuida de vínculos íntimos, comunicação e suporte emocional que sustentam a confiança mútua.",
+      "phrase": "Conexões verdadeiras transformam destinos."
+    },
+    {
+      "code": "trabalho-lideranca-financas",
+      "name": "Trabalho, Liderança & Finanças",
+      "color": "#1ABC9C",
+      "icon": "🚀",
+      "description": "Equilibra produtividade, propósito profissional e sabedoria financeira para gerar impacto sustentável.",
+      "phrase": "Lidere com clareza e abundância inteligente."
+    },
+    {
+      "code": "espiritualidade-vida-com-deus",
+      "name": "Espiritualidade & Vida com Deus",
+      "color": "#F8C471",
+      "icon": "🕊️",
+      "description": "Aprofunda a presença divina, descanso espiritual e práticas que renovam a alma diariamente.",
+      "phrase": "Ande em paz com o divino que habita em você."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação Avançada – Quiz</title>
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/quiz.css" />
+</head>
+<body>
+    <header>
+        <h1>Avaliação Avançada</h1>
+        <div id="quiz-area-label">Carregando área...</div>
+    </header>
+    <main>
+        <div class="quiz-container card">
+            <div class="progress-container">
+                <div id="quiz-progress-bar"></div>
+            </div>
+            <div id="question-container">
+                <h2 id="question-text">Carregando pergunta...</h2>
+                <div id="options-container">
+                    <!-- Opções serão inseridas aqui pelo JS -->
+                </div>
+            </div>
+            <div class="quiz-footer">
+                <div id="progress">Pergunta 1 de 18</div>
+                <button id="next-btn" disabled>Próxima</button>
+            </div>
+        </div>
+    </main>
+    <script src="../assets/js/needs-quiz.js"></script>
+</body>
+</html>
